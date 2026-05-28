@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "FB-00236",
+    "received_at": "2026-03-10T00:25:09.368091",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "PSLE scoring concern",
+    "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00163",
+    "received_at": "2026-03-10T01:33:17.589584",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Cleanliness at Hougang hawker centre",
+    "body": "Construction dust from the BTO site at Ang Mo Kio is blowing into our flats every afternoon. Reported to NEA, they said within permissible limits. The 'permissible limits' need updating — we can't open windows.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00070",
+    "received_at": "2026-03-10T10:45:59.936724",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "Suggestion: more feeder buses for Toa Payoh",
+    "body": "Quick suggestion — could we get more feeder bus frequency for Jurong East during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00031",
+    "received_at": "2026-03-10T20:22:05.195577",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "Taxi refusing short trips at Yishun MRT",
+    "body": "Took a taxi from Jurong East MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00267",
+    "received_at": "2026-03-11T01:18:50.420895",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "Bus 53 skipping stops at peak hour",
+    "body": "URGENT — train evacuation at Tampines station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00166",
+    "received_at": "2026-03-11T06:04:53.139852",
+    "from_name": "Priya Devi",
+    "from_email": "priya.devi@example.com",
+    "subject": "Foreign worker EP renewal experience",
+    "body": "Completed the PCP for tech sales transition. Honest feedback — the structured learning was solid but the employer placement was weak. I ended up at a company that didn't really know what to do with me. Coaching component needs strengthening.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00283",
+    "received_at": "2026-03-11T10:05:22.969756",
+    "from_name": "Priya Devi",
+    "from_email": "priya.devi@example.com",
+    "subject": "HDB lift breakdown at Block 750, Bedok",
+    "body": "The lift at Block 483 Pasir Ris has been down for 4 days. I am 78 years old and live on the 14th floor. Yesterday I could not go down to get groceries. My neighbour helped but this cannot continue. When will it be fixed?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00015",
+    "received_at": "2026-03-11T12:49:05.415962",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "Cycling on pedestrian paths — enforcement?",
+    "body": "PMD and bicycle riders consistently using the pedestrian path at high speed along the park connector at Jurong East. The 'cyclists dismount' signs are ignored. An elderly resident was knocked down last month. When does enforcement actually happen?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00039",
+    "received_at": "2026-03-11T13:47:09.676533",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Stray cats — sterilisation programme",
+    "body": "Wanted to commend the TNRM programme at our estate — visibly fewer kittens this year compared to 2024 when there were litters everywhere. The volunteers are doing good work. Please continue funding this.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00229",
+    "received_at": "2026-03-11T14:14:31.053530",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Singpass login failure on iOS",
+    "body": "Tried to file my tax return on IRAS this morning. Got a 'Session timeout' error after 30 min of inputting. Lost everything. Why doesn't the form save progress automatically in 2026?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00032",
+    "received_at": "2026-03-12T00:28:18.629423",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "ICA passport renewal — Singpass error",
+    "body": "Tried to file my tax return on IRAS this morning. Got a 'Session timeout' error after 30 min of inputting. Lost everything. Why doesn't the form save progress automatically in 2026?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00099",
+    "received_at": "2026-03-12T04:34:54.379243",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Severe overcrowding on Circle line",
+    "body": "Bus 85 has been skipping the Toa Payoh stop during peak hour. I've missed three appointments. The drivers say it's because the bus is full but the next one is 25 minutes away. This is unacceptable for a service we pay for.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00248",
+    "received_at": "2026-03-12T08:54:46.689121",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Stray cats — sterilisation programme",
+    "body": "Wanted to commend the TNRM programme at our estate — visibly fewer kittens this year compared to 2024 when there were litters everywhere. The volunteers are doing good work. Please continue funding this.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00205",
+    "received_at": "2026-03-12T09:59:37.928773",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Career conversion programme feedback",
+    "body": "Going through EP renewal for our domestic helper. MOM portal asks for documents we've already uploaded. Process is opaque — no status visibility. This is stressful for both employer and helper.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00162",
+    "received_at": "2026-03-12T22:58:12.787437",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "Cleanliness at Serangoon hawker centre",
+    "body": "The Hougang hawker centre has been visibly dirty for weeks. Trays not cleared, floors sticky, pigeons inside. The cleaning contractor seems understaffed. Could NEA review the contract?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00067",
+    "received_at": "2026-03-13T05:46:03.338168",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "Vaccination appointment availability",
+    "body": "Just wanted to thank the staff at Yishun Polyclinic — saw Dr Lim today and she was thorough, kind, and explained everything clearly. Don't always send complaints. Good things happen too.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00035",
+    "received_at": "2026-03-13T06:51:38.932041",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "GST voucher amount inadequate",
+    "body": "Conservancy charge went up again. Third increase in two years. We're a working-class family in a 3-room flat. The CDC vouchers help but they don't offset the ongoing fee hikes. Where is the money going?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00164",
+    "received_at": "2026-03-14T13:16:47.392056",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Cleanliness at Woodlands hawker centre",
+    "body": "Wanted to commend the TNRM programme at our estate — visibly fewer kittens this year compared to 2024 when there were litters everywhere. The volunteers are doing good work. Please continue funding this.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00089",
+    "received_at": "2026-03-14T18:08:27.042896",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "BTO completion delay update?",
+    "body": "The lift at Block 535 Clementi has been down for 4 days. I am 78 years old and live on the 14th floor. Yesterday I could not go down to get groceries. My neighbour helped but this cannot continue. When will it be fixed?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00308",
+    "received_at": "2026-03-14T19:24:34.039565",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "ICA appointment availability",
+    "body": "Trying to book an ICA appointment for my child's passport. Earliest slot is 7 weeks away. We have a confirmed trip in 5 weeks. The walk-in option no longer exists. What are families supposed to do?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00287",
+    "received_at": "2026-03-15T01:53:08.405670",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Polyclinic wait time at Bukit Panjang polyclinic",
+    "body": "URGENT: my elderly mother fell at home and we're at A&E. She's been waiting 4 hours with a possible hip fracture, no pain relief, no scan yet. Please escalate. +65 91713023",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00022",
+    "received_at": "2026-03-15T07:10:36.275402",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "Feedback on full SBB rollout",
+    "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00111",
+    "received_at": "2026-03-15T08:10:11.536165",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Feedback on full SBB rollout",
+    "body": "School bus fees up 18% this year. The operator says fuel and driver wages. I get it but 18% in one year is a lot for a family with two kids. Is there any subsidy review for middle-income families coming?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00059",
+    "received_at": "2026-03-15T20:02:05.313900",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Random observation about MRT",
+    "body": "Caught myself appreciating something today — the air-con on the MRT was working perfectly during a heat wave outside. Small thing. Thanks.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00284",
+    "received_at": "2026-03-15T23:57:09.130338",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "IRAS response time — query unanswered",
+    "body": "CPF withdrawal at 65. Online process was actually smooth. Documents clear, no surprise queries. Money in my account in 4 working days. Credit where due.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00233",
+    "received_at": "2026-03-16T13:09:17.510822",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "Dengue cluster at Pasir Ris — update",
+    "body": "Wanted to commend the TNRM programme at our estate — visibly fewer kittens this year compared to 2024 when there were litters everywhere. The volunteers are doing good work. Please continue funding this.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00165",
+    "received_at": "2026-03-16T13:41:00.277359",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "IRAS portal — tax filing issue",
+    "body": "My MyInfo address shows my previous address even though I updated it on ICA two months ago. Tried to use it for a bank application and got rejected because the address didn't match my IC. The data sync between agencies is clearly broken.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00137",
+    "received_at": "2026-03-16T18:03:27.671328",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Electricity tariff",
+    "body": "Childcare fees for my 3-year-old just went up 7%. We're already paying $1,400/month after subsidies. The 'affordable preschool' framing is increasingly disconnected from reality. Please review the subsidy formula.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00260",
+    "received_at": "2026-03-16T23:50:16.981268",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "HDB lift breakdown at Block 794, Sengkang",
+    "body": "The HEIP works at our block have started. I just want to say the contractors have been polite and the noise has been within permitted hours. Appreciate that. Just one thing — could you put up more notices in Tamil and Malay too?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00110",
+    "received_at": "2026-03-17T01:12:40.724077",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "MOE FAS application process",
+    "body": "We were not allocated a place in our preferred school despite living within 1km. The next school is 2.3km away. With both parents working this is a real logistical issue. Requesting a review of our case. Child's ID redacted but available.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00038",
+    "received_at": "2026-03-17T02:21:10.926002",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Bus 53 skipping stops at peak hour",
+    "body": "The new bus interchange at Clementi is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00226",
+    "received_at": "2026-03-18T07:46:57.227542",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "WSG SkillsFuture course quality",
+    "body": "Completed the PCP for tech sales transition. Honest feedback — the structured learning was solid but the employer placement was weak. I ended up at a company that didn't really know what to do with me. Coaching component needs strengthening.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00123",
+    "received_at": "2026-03-18T10:40:36.119648",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Dengue cluster at Toa Payoh — update",
+    "body": "Construction dust from the BTO site at Ang Mo Kio is blowing into our flats every afternoon. Reported to NEA, they said within permissible limits. The 'permissible limits' need updating — we can't open windows.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00169",
+    "received_at": "2026-03-18T16:46:04.850816",
+    "from_name": "Tan Wei Ming",
+    "from_email": "tan.wei.ming@example.com",
+    "subject": "BTO completion delay update?",
+    "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00094",
+    "received_at": "2026-03-19T00:46:34.973556",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "PSLE scoring concern",
+    "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00084",
+    "received_at": "2026-03-19T10:33:07.787255",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Random observation about MRT",
+    "body": "Caught myself appreciating something today — the air-con on the MRT was working perfectly during a heat wave outside. Small thing. Thanks.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00060",
+    "received_at": "2026-03-19T10:34:55.668055",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Mental health support access",
+    "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00180",
+    "received_at": "2026-03-19T23:37:29.191616",
+    "from_name": "Priya Devi",
+    "from_email": "priya.devi@example.com",
+    "subject": "Volunteer recognition",
+    "body": "Could we have a community garden plot at Bedok? There's an unused grass patch next to Block 112. Several neighbours have expressed interest. Happy to coordinate if there's a process to request.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00293",
+    "received_at": "2026-03-20T07:28:17.322743",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Feedback on the new bus interchange at Bedok",
+    "body": "The new bus interchange at Jurong East is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00011",
+    "received_at": "2026-03-20T07:34:29.658007",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "BTO completion delay update?",
+    "body": "Any update on the BTO at Sengkang? We were told completion Q2 2026 but it's already May and we have no concrete date. We've been renting in the meantime and the costs are mounting. A clear update — even bad news — would help us plan.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00155",
+    "received_at": "2026-03-20T11:49:56.765232",
+    "from_name": "Tan Wei Ming",
+    "from_email": "tan.wei.ming@example.com",
+    "subject": "Plastic bag charge — feedback",
+    "body": "There's an overgrown branch from the rain tree outside Block 560 that's now touching my 8th floor window. Worried about falling branches in a storm. Reported to town council 3 weeks ago.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00124",
+    "received_at": "2026-03-20T17:49:14.324303",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "Workfare payment delay",
+    "body": "Completed a SkillsFuture course on data analytics. Subsidised. The content was 5 years out of date — no mention of GenAI tools at all in 2026. Trainer was reading slides verbatim. We need quality control on this funding.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00146",
+    "received_at": "2026-03-21T12:20:40.651232",
+    "from_name": "Tan Wei Ming",
+    "from_email": "tan.wei.ming@example.com",
+    "subject": "CPF withdrawal process feedback",
+    "body": "Trying to book an ICA appointment for my child's passport. Earliest slot is 7 weeks away. We have a confirmed trip in 5 weeks. The walk-in option no longer exists. What are families supposed to do?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00040",
+    "received_at": "2026-03-21T22:42:03.819886",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "PHV driver took the long route",
+    "body": "Took a taxi from Bedok MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00207",
+    "received_at": "2026-03-22T01:04:45.572536",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Severe overcrowding on Downtown line",
+    "body": "Quick suggestion — could we get more feeder bus frequency for Bukit Batok during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00090",
+    "received_at": "2026-03-22T01:10:50.414338",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Cycling on pedestrian paths — enforcement?",
+    "body": "Group of teenagers gathering at the void deck of Block 396 every night until 2-3am. Smoking, drinking, loud music. We've called the police three times. Officers come, they disperse, they're back the next night. We need a more sustained response.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00056",
+    "received_at": "2026-03-22T02:24:38.519640",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "Suggestion: smart traffic lights",
+    "body": "Suggestion — could we trial AI-adjusted traffic lights at Toa Payoh junction? The fixed cycles cause unnecessary waits at 11pm when there's no traffic. Other cities have done this.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00179",
+    "received_at": "2026-03-22T08:11:19.591477",
+    "from_name": "Fatimah Bte Hassan",
+    "from_email": "fatimah.bte.hassan@example.com",
+    "subject": "MyInfo data outdated — how to update?",
+    "body": "LifeSG app crashes immediately on launch after the latest update. Android 14, Samsung S23. Reinstalled, cleared cache, same issue. The bus arrival widget worked great before — now I have to use a third party app.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00217",
+    "received_at": "2026-03-22T10:49:20.701514",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "PHV driver took the long route",
+    "body": "Quick suggestion — could we get more feeder bus frequency for Bukit Batok during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00306",
+    "received_at": "2026-03-22T20:16:24.568304",
+    "from_name": "Tan Wei Ming",
+    "from_email": "tan.wei.ming@example.com",
+    "subject": "Volunteer recognition",
+    "body": "PA registration page froze when I tried to book the cooking class. Tried Chrome, Firefox, Edge. Each time a different error. Eventually phoned and was told 'class full.' Annoying when the website never confirmed.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00243",
+    "received_at": "2026-03-23T14:12:41.822574",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Severe overcrowding on Circle line",
+    "body": "The new bus interchange at Ang Mo Kio is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00196",
+    "received_at": "2026-03-24T09:09:59.443745",
+    "from_name": "Priya Devi",
+    "from_email": "priya.devi@example.com",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00114",
+    "received_at": "2026-03-24T15:54:02.095195",
+    "from_name": "Priya Devi",
+    "from_email": "priya.devi@example.com",
+    "subject": "School bus pricing increase",
+    "body": "School bus fees up 18% this year. The operator says fuel and driver wages. I get it but 18% in one year is a lot for a family with two kids. Is there any subsidy review for middle-income families coming?",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00304",
+    "received_at": "2026-03-24T18:28:46.944160",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Water leak from upstairs unit — no response from town council",
+    "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00272",
+    "received_at": "2026-03-25T00:31:47.277876",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "HDB lift breakdown at Block 121, Woodlands",
+    "body": "Any update on the BTO at Hougang? We were told completion Q2 2026 but it's already May and we have no concrete date. We've been renting in the meantime and the costs are mounting. A clear update — even bad news — would help us plan.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00221",
+    "received_at": "2026-03-25T04:18:14.471547",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Plastic bag charge — feedback",
+    "body": "Wanted to commend the TNRM programme at our estate — visibly fewer kittens this year compared to 2024 when there were litters everywhere. The volunteers are doing good work. Please continue funding this.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00074",
+    "received_at": "2026-03-25T12:57:03.058544",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "ICA appointment availability",
+    "body": "CPF withdrawal at 65. Online process was actually smooth. Documents clear, no surprise queries. Money in my account in 4 working days. Credit where due.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00026",
+    "received_at": "2026-03-25T19:33:48.072058",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Tree pruning request — overgrown branch",
+    "body": "The plastic bag charge has been in effect for a while now. Honestly it's working — I see fewer plastic bags everywhere. Small thing but a good policy. Thank you.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00194",
+    "received_at": "2026-03-25T23:52:42.019292",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "IRAS response time — query unanswered",
+    "body": "Submitted a query to IRAS via the portal 18 working days ago. SLA is 5 working days. No acknowledgement, no holding response, nothing. The portal shows 'in progress.' Please follow up — case ref redacted in this email.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00298",
+    "received_at": "2026-03-26T06:01:30.415687",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "Difficulty getting CHAS appointment",
+    "body": "I'm a CHAS Blue card holder. Tried to book a GP appointment near Toa Payoh for 5 days running. Every clinic is either fully booked or not accepting new CHAS patients. What's the point of the card if I can't get an appointment?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00234",
+    "received_at": "2026-03-26T16:39:25.536076",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Feedback on full SBB rollout",
+    "body": "Tried to apply for MOE FAS. The online form crashes on Step 4 every time, both Chrome and Safari. Have screenshots. Called the hotline, was told 'we'll log a ticket.' Two weeks later, no update.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00007",
+    "received_at": "2026-03-26T23:18:58.689086",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Career conversion programme feedback",
+    "body": "Completed a SkillsFuture course on data analytics. Subsidised. The content was 5 years out of date — no mention of GenAI tools at all in 2026. Trainer was reading slides verbatim. We need quality control on this funding.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00263",
+    "received_at": "2026-03-27T07:44:35.286993",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Tree pruning request — overgrown branch",
+    "body": "Construction dust from the BTO site at Sengkang is blowing into our flats every afternoon. Reported to NEA, they said within permissible limits. The 'permissible limits' need updating — we can't open windows.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00136",
+    "received_at": "2026-03-27T18:28:30.359869",
+    "from_name": "Tan Wei Ming",
+    "from_email": "tan.wei.ming@example.com",
+    "subject": "Primary 1 registration outcome — appeal",
+    "body": "We were not allocated a place in our preferred school despite living within 1km. The next school is 2.3km away. With both parents working this is a real logistical issue. Requesting a review of our case. Child's ID redacted but available.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00076",
+    "received_at": "2026-03-27T18:51:28.603666",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "Feedback on the new HDB upgrading works",
+    "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00191",
+    "received_at": "2026-03-27T21:18:07.892989",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "Stray cats — sterilisation programme",
+    "body": "Dengue cluster declared at Pasir Ris two weeks ago. I see the NEA notices but I haven't seen any actual fogging in our area. What's the schedule? My neighbour just got diagnosed.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00045",
+    "received_at": "2026-03-27T22:53:10.906293",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Suggestion: more feeder buses for Clementi",
+    "body": "Have been taking the North-East line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00285",
+    "received_at": "2026-03-28T01:11:15.237647",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "Polyclinic wait time at Bedok polyclinic",
+    "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00037",
+    "received_at": "2026-03-28T09:29:05.317127",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "Food prices at hawker centres — feedback",
+    "body": "Conservancy charge went up again. Third increase in two years. We're a working-class family in a 3-room flat. The CDC vouchers help but they don't offset the ongoing fee hikes. Where is the money going?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00213",
+    "received_at": "2026-03-28T11:01:35.260643",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00295",
+    "received_at": "2026-03-28T16:51:35.243006",
+    "from_name": "Fatimah Bte Hassan",
+    "from_email": "fatimah.bte.hassan@example.com",
+    "subject": "School bus pricing increase",
+    "body": "School bus fees up 18% this year. The operator says fuel and driver wages. I get it but 18% in one year is a lot for a family with two kids. Is there any subsidy review for middle-income families coming?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00201",
+    "received_at": "2026-03-28T19:12:33.384560",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Suggestion: more feeder buses for Serangoon",
+    "body": "Took a taxi from Hougang MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00168",
+    "received_at": "2026-03-29T05:54:20.331235",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "Mental health support access",
+    "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00050",
+    "received_at": "2026-03-29T15:32:29.195190",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "Severe overcrowding on North-East line",
+    "body": "Bus 151 has been skipping the Punggol stop during peak hour. I've missed three appointments. The drivers say it's because the bus is full but the next one is 25 minutes away. This is unacceptable for a service we pay for.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00029",
+    "received_at": "2026-03-30T14:31:50.316109",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "Just wanted to say thanks",
+    "body": "Caught myself appreciating something today — the air-con on the MRT was working perfectly during a heat wave outside. Small thing. Thanks.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00270",
+    "received_at": "2026-03-30T16:04:27.898251",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Severe overcrowding on Circle line",
+    "body": "Quick suggestion — could we get more feeder bus frequency for Yishun during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00182",
+    "received_at": "2026-03-30T23:21:16.057782",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Mental health support access",
+    "body": "I'm a CHAS Blue card holder. Tried to book a GP appointment near Bedok for 5 days running. Every clinic is either fully booked or not accepting new CHAS patients. What's the point of the card if I can't get an appointment?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00200",
+    "received_at": "2026-03-31T08:21:23.470206",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "HDB lift breakdown at Block 282, Serangoon",
+    "body": "The HEIP works at our block have started. I just want to say the contractors have been polite and the noise has been within permitted hours. Appreciate that. Just one thing — could you put up more notices in Tamil and Malay too?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00282",
+    "received_at": "2026-03-31T10:55:35.287771",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Feedback on the new bus interchange at Yishun",
+    "body": "URGENT — train evacuation at Choa Chu Kang station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00186",
+    "received_at": "2026-03-31T13:40:17.473467",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "HDB lift breakdown at Block 594, Clementi",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00188",
+    "received_at": "2026-03-31T16:04:53.570053",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "MyInfo data outdated — how to update?",
+    "body": "Singpass app keeps logging me out after the update last week. iOS 17.5, iPhone 14. Have to re-authenticate with fingerprint every single time I open the app. Used to work fine. Three friends with iPhones reporting the same.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00214",
+    "received_at": "2026-03-31T16:20:05.931587",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "Food prices at hawker centres — feedback",
+    "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00208",
+    "received_at": "2026-03-31T16:34:57.510898",
+    "from_name": "Fatimah Bte Hassan",
+    "from_email": "fatimah.bte.hassan@example.com",
+    "subject": "Hospital A&E experience — feedback",
+    "body": "I'm a CHAS Blue card holder. Tried to book a GP appointment near Yishun for 5 days running. Every clinic is either fully booked or not accepting new CHAS patients. What's the point of the card if I can't get an appointment?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00223",
+    "received_at": "2026-03-31T16:44:25.076829",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Streetlight outage on Tampines Ave 5",
+    "body": "Streetlight outside Block 550 on Hougang Ave 8 has been out for 11 days. It's pitch dark on that stretch. Already reported via OneService twice. When?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00043",
+    "received_at": "2026-03-31T18:45:14.310632",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "HDB lift breakdown at Block 279, Punggol",
+    "body": "The HEIP works at our block have started. I just want to say the contractors have been polite and the noise has been within permitted hours. Appreciate that. Just one thing — could you put up more notices in Tamil and Malay too?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00279",
+    "received_at": "2026-03-31T21:08:23.660852",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "MRT delay on Downtown line again this morning",
+    "body": "Have been taking the Circle line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00277",
+    "received_at": "2026-04-01T01:17:29.594680",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "School bus pricing increase",
+    "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00297",
+    "received_at": "2026-04-01T04:34:57.999923",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "Cycling on pedestrian paths — enforcement?",
+    "body": "Pedestrian crossing at the junction of Jurong East St 13 and Jurong East Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00120",
+    "received_at": "2026-04-01T06:01:25.559909",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "Severe overcrowding on Circle line",
+    "body": "I was stuck on the North-East line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00314",
+    "received_at": "2026-04-01T07:36:00.034740",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Cleanliness at Yishun hawker centre",
+    "body": "Dengue cluster declared at Bukit Batok two weeks ago. I see the NEA notices but I haven't seen any actual fogging in our area. What's the schedule? My neighbour just got diagnosed.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00250",
+    "received_at": "2026-04-01T11:59:56.683595",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Compliment for staff at Tampines CC",
+    "body": "Wanted to compliment Mr Tan at the Hougang CC. Helped my elderly father with the LifeSG app patiently for almost an hour. This is the kind of public service that builds trust. Please pass on the thanks.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00157",
+    "received_at": "2026-04-01T12:13:07.301999",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "PA programme registration glitch",
+    "body": "Attended the RC Vesak Day event at our block. Well-organised, good turnout, food was generous. Just a note — please rotate the volunteer pool. Same 4 aunties always doing setup and teardown.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00310",
+    "received_at": "2026-04-01T12:23:14.331805",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "Stray cats — sterilisation programme",
+    "body": "Wanted to commend the TNRM programme at our estate — visibly fewer kittens this year compared to 2024 when there were litters everywhere. The volunteers are doing good work. Please continue funding this.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00081",
+    "received_at": "2026-04-01T22:35:58.102395",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "Why is the Downtown line breaking down weekly now?",
+    "body": "URGENT — train evacuation at Pasir Ris station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00242",
+    "received_at": "2026-04-01T22:52:33.300871",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Vaccination appointment availability",
+    "body": "Went to Clementi Polyclinic on Monday. 3 hour wait for a 5 minute consultation. The booking system said 30 min wait. The staff were apologetic but this is the third visit in a row. Is there a staffing problem we should know about?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00002",
+    "received_at": "2026-04-01T23:34:30.729317",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "CPF withdrawal process feedback",
+    "body": "Wanted to compliment Mr Tan at the Jurong East CC. Helped my elderly father with the LifeSG app patiently for almost an hour. This is the kind of public service that builds trust. Please pass on the thanks.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00148",
+    "received_at": "2026-04-02T02:38:06.692789",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Bus 85 skipping stops at peak hour",
+    "body": "Have been taking the East-West line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00290",
+    "received_at": "2026-04-02T08:22:55.021600",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "Suggestion: smart traffic lights",
+    "body": "Caught myself appreciating something today — the air-con on the MRT was working perfectly during a heat wave outside. Small thing. Thanks.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00237",
+    "received_at": "2026-04-02T10:59:23.153194",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "HDB lift breakdown at Block 303, Bukit Panjang",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00082",
+    "received_at": "2026-04-02T15:17:41.360249",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "BTO completion delay update?",
+    "body": "Any update on the BTO at Punggol? We were told completion Q2 2026 but it's already May and we have no concrete date. We've been renting in the meantime and the costs are mounting. A clear update — even bad news — would help us plan.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00275",
+    "received_at": "2026-04-02T16:10:36.247648",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Town council responsiveness",
+    "body": "I've been emailing the town council for 6 weeks about a faulty drainage cover. Three different officers have replied with 'we'll look into this.' Today I called and was told 'no record found.' Where is the accountability?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00184",
+    "received_at": "2026-04-02T23:07:25.886468",
+    "from_name": "Tan Wei Ming",
+    "from_email": "tan.wei.ming@example.com",
+    "subject": "PHV driver took the long route",
+    "body": "Bus 76 has been skipping the Clementi stop during peak hour. I've missed three appointments. The drivers say it's because the bus is full but the next one is 25 minutes away. This is unacceptable for a service we pay for.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00109",
+    "received_at": "2026-04-03T02:13:55.295652",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Electricity tariff",
+    "body": "Hawker prices are quietly creeping up everywhere. $4.50 for chicken rice is now the norm in town. I get inflation but the gap between hawker and food court is closing fast. Any policy levers being considered?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00101",
+    "received_at": "2026-04-03T08:08:18.557666",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Singapore did good — feedback",
+    "body": "Sometimes I forget to say this — overall, Singapore works. Trains mostly run, bins get emptied, parks are clean, healthcare is accessible. I complain about specifics but the baseline is genuinely high. Thank you to the people who keep it that way.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00012",
+    "received_at": "2026-04-03T08:51:27.178511",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "HDB lift breakdown at Block 782, Hougang",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00192",
+    "received_at": "2026-04-03T09:48:32.919729",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "PA programme registration glitch",
+    "body": "PA registration page froze when I tried to book the cooking class. Tried Chrome, Firefox, Edge. Each time a different error. Eventually phoned and was told 'class full.' Annoying when the website never confirmed.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00088",
+    "received_at": "2026-04-03T18:38:58.334390",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "The lift at Block 493 Serangoon has been down for 4 days. I am 78 years old and live on the 14th floor. Yesterday I could not go down to get groceries. My neighbour helped but this cannot continue. When will it be fixed?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00143",
+    "received_at": "2026-04-03T22:47:48.153216",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "IRAS portal — tax filing issue",
+    "body": "My MyInfo address shows my previous address even though I updated it on ICA two months ago. Tried to use it for a bank application and got rejected because the address didn't match my IC. The data sync between agencies is clearly broken.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00291",
+    "received_at": "2026-04-04T00:24:06.856156",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Cycling on pedestrian paths — enforcement?",
+    "body": "I saw a man taking photos of children at the playground in Jurong East park this evening. Approached him, he claimed he was photographing 'the architecture.' Reported to police, they took a statement. Wanted to flag this to NParks too — staff presence at playgrounds during after-school hours would help.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00273",
+    "received_at": "2026-04-04T03:58:27.333545",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Career conversion programme feedback",
+    "body": "Going through EP renewal for our domestic helper. MOM portal asks for documents we've already uploaded. Process is opaque — no status visibility. This is stressful for both employer and helper.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00156",
+    "received_at": "2026-04-04T09:46:13.522959",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "ICA passport renewal — Singpass error",
+    "body": "Wanted to say — the LifeSG bills feature is genuinely useful. I now pay my utilities, conservancy, and HDB loan in one place. Took a while to find but it's a quietly good piece of work. More of this please.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00125",
+    "received_at": "2026-04-04T10:52:29.110415",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "RC event feedback",
+    "body": "Attended the RC Vesak Day event at our block. Well-organised, good turnout, food was generous. Just a note — please rotate the volunteer pool. Same 4 aunties always doing setup and teardown.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00195",
+    "received_at": "2026-04-04T23:19:33.210188",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Volunteer recognition",
+    "body": "The senior activity centre at Woodlands is great but the programmes are heavily mahjong-focused. Could we get more variety? Brisk walking groups, gardening, simple tech classes for seniors. I asked 12 friends — there's demand.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00062",
+    "received_at": "2026-04-05T00:55:33.843725",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "Food prices at hawker centres — feedback",
+    "body": "Electricity bill jumped 22% this quarter. SP Group says 'global energy market.' Singapore is supposed to have one of the most efficient grids in the world. The pricing volatility being passed straight through to consumers feels lazy.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00047",
+    "received_at": "2026-04-05T02:09:36.304129",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "GST voucher amount inadequate",
+    "body": "Hawker prices are quietly creeping up everywhere. $4.50 for chicken rice is now the norm in town. I get inflation but the gap between hawker and food court is closing fast. Any policy levers being considered?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00063",
+    "received_at": "2026-04-05T04:45:44.894346",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Why is the Thomson-East Coast line breaking down weekly now?",
+    "body": "Bus 53 has been skipping the Pasir Ris stop during peak hour. I've missed three appointments. The drivers say it's because the bus is full but the next one is 25 minutes away. This is unacceptable for a service we pay for.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00057",
+    "received_at": "2026-04-05T05:39:54.612059",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "RC event feedback",
+    "body": "The senior activity centre at Hougang is great but the programmes are heavily mahjong-focused. Could we get more variety? Brisk walking groups, gardening, simple tech classes for seniors. I asked 12 friends — there's demand.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00276",
+    "received_at": "2026-04-05T09:17:53.578764",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Rodent issue in Sengkang estate",
+    "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00122",
+    "received_at": "2026-04-05T18:37:56.907812",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Why is the North-South line breaking down weekly now?",
+    "body": "Quick suggestion — could we get more feeder bus frequency for Tampines during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00235",
+    "received_at": "2026-04-05T20:48:40.447678",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "HDB lift breakdown at Block 264, Bukit Panjang",
+    "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00268",
+    "received_at": "2026-04-05T22:22:02.643857",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "Suggestion: more feeder buses for Tampines",
+    "body": "Took a taxi from Bukit Batok MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00320",
+    "received_at": "2026-04-06T00:26:21.040592",
+    "from_name": "Tan Wei Ming",
+    "from_email": "tan.wei.ming@example.com",
+    "subject": "Pedestrian crossing at Sengkang — near miss",
+    "body": "I saw a man taking photos of children at the playground in Pasir Ris park this evening. Approached him, he claimed he was photographing 'the architecture.' Reported to police, they took a statement. Wanted to flag this to NParks too — staff presence at playgrounds during after-school hours would help.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00149",
+    "received_at": "2026-04-06T12:56:14.211262",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "Rodent issue in Tampines estate",
+    "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00121",
+    "received_at": "2026-04-06T14:33:03.894408",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Polyclinic wait time at Yishun polyclinic",
+    "body": "URGENT: my elderly mother fell at home and we're at A&E. She's been waiting 4 hours with a possible hip fracture, no pain relief, no scan yet. Please escalate. +65 94789856",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00245",
+    "received_at": "2026-04-07T08:28:24.142433",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Town council responsiveness",
+    "body": "CPF withdrawal at 65. Online process was actually smooth. Documents clear, no surprise queries. Money in my account in 4 working days. Credit where due.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00150",
+    "received_at": "2026-04-07T11:24:07.719714",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "Bus 12 skipping stops at peak hour",
+    "body": "The new bus interchange at Woodlands is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00104",
+    "received_at": "2026-04-07T16:37:12.276205",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "BTO completion delay update?",
+    "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00020",
+    "received_at": "2026-04-07T17:42:02.737007",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Tree pruning request — overgrown branch",
+    "body": "Construction dust from the BTO site at Bedok is blowing into our flats every afternoon. Reported to NEA, they said within permissible limits. The 'permissible limits' need updating — we can't open windows.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00100",
+    "received_at": "2026-04-08T03:01:37.034277",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Dengue cluster at Yishun — update",
+    "body": "The Choa Chu Kang hawker centre has been visibly dirty for weeks. Trays not cleared, floors sticky, pigeons inside. The cleaning contractor seems understaffed. Could NEA review the contract?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00078",
+    "received_at": "2026-04-08T09:10:32.134408",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Dengue cluster at Tampines — update",
+    "body": "Wanted to commend the TNRM programme at our estate — visibly fewer kittens this year compared to 2024 when there were litters everywhere. The volunteers are doing good work. Please continue funding this.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00027",
+    "received_at": "2026-04-08T15:14:00.093615",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "The HEIP works at our block have started. I just want to say the contractors have been polite and the noise has been within permitted hours. Appreciate that. Just one thing — could you put up more notices in Tamil and Malay too?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00048",
+    "received_at": "2026-04-08T23:58:13.632671",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Workfare payment delay",
+    "body": "My Workfare payment is 6 weeks late. Hotline says 'processing.' I rely on this. Please check on this with urgency.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00181",
+    "received_at": "2026-04-09T02:32:19.545982",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "Taxi refusing short trips at Bedok MRT",
+    "body": "The new bus interchange at Jurong East is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00151",
+    "received_at": "2026-04-09T04:35:58.153831",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Childcare fees — review",
+    "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00021",
+    "received_at": "2026-04-09T05:11:36.614556",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "School bus pricing increase",
+    "body": "School bus fees up 18% this year. The operator says fuel and driver wages. I get it but 18% in one year is a lot for a family with two kids. Is there any subsidy review for middle-income families coming?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00228",
+    "received_at": "2026-04-09T07:09:09.538908",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Cycling on pedestrian paths — enforcement?",
+    "body": "I saw a man taking photos of children at the playground in Ang Mo Kio park this evening. Approached him, he claimed he was photographing 'the architecture.' Reported to police, they took a statement. Wanted to flag this to NParks too — staff presence at playgrounds during after-school hours would help.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00144",
+    "received_at": "2026-04-09T16:36:27.095917",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Suspicious activity at Punggol park",
+    "body": "Pedestrian crossing at the junction of Hougang Ave 8 and Woodlands Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00115",
+    "received_at": "2026-04-09T22:46:21.607407",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Compliment for staff at Woodlands CC",
+    "body": "Submitted a query to IRAS via the portal 18 working days ago. SLA is 5 working days. No acknowledgement, no holding response, nothing. The portal shows 'in progress.' Please follow up — case ref redacted in this email.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00006",
+    "received_at": "2026-04-10T07:17:01.213346",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "MyInfo data outdated — how to update?",
+    "body": "LifeSG app crashes immediately on launch after the latest update. Android 14, Samsung S23. Reinstalled, cleared cache, same issue. The bus arrival widget worked great before — now I have to use a third party app.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00230",
+    "received_at": "2026-04-10T07:19:16.395080",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Severe overcrowding on North-East line",
+    "body": "The new bus interchange at Choa Chu Kang is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00274",
+    "received_at": "2026-04-10T07:41:38.059064",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "Feedback on the new HDB upgrading works",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00239",
+    "received_at": "2026-04-10T09:54:44.104596",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "PHV driver took the long route",
+    "body": "Have been taking the North-South line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00130",
+    "received_at": "2026-04-10T10:34:59.737359",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Cleanliness at Sengkang hawker centre",
+    "body": "There's an overgrown branch from the rain tree outside Block 563 that's now touching my 8th floor window. Worried about falling branches in a storm. Reported to town council 3 weeks ago.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00261",
+    "received_at": "2026-04-10T11:01:33.973150",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Suggestion: more feeder buses for Bukit Batok",
+    "body": "URGENT — train evacuation at Sengkang station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00256",
+    "received_at": "2026-04-10T16:14:27.224136",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "Volunteer recognition",
+    "body": "Could we have a community garden plot at Ang Mo Kio? There's an unused grass patch next to Block 566. Several neighbours have expressed interest. Happy to coordinate if there's a process to request.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00225",
+    "received_at": "2026-04-10T19:47:09.989635",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Vaccination appointment availability",
+    "body": "I've been trying to access mental health support through the public system. The IMH wait is 8 weeks. CHAT has limited slots for adults. Private is $300/session and I can't afford it. The 'mental wellness initiatives' are all marketing — actual access is broken.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00052",
+    "received_at": "2026-04-10T20:59:51.763294",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "MRT delay on Circle line again this morning",
+    "body": "Quick suggestion — could we get more feeder bus frequency for Ang Mo Kio during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00231",
+    "received_at": "2026-04-10T21:47:38.152189",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "Singpass login failure on iOS",
+    "body": "My MyInfo address shows my previous address even though I updated it on ICA two months ago. Tried to use it for a bank application and got rejected because the address didn't match my IC. The data sync between agencies is clearly broken.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00302",
+    "received_at": "2026-04-11T03:09:45.395448",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "Feedback on the new HDB upgrading works",
+    "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00028",
+    "received_at": "2026-04-11T09:50:50.262140",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "BTO completion delay update?",
+    "body": "The HEIP works at our block have started. I just want to say the contractors have been polite and the noise has been within permitted hours. Appreciate that. Just one thing — could you put up more notices in Tamil and Malay too?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00265",
+    "received_at": "2026-04-11T13:16:48.049002",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00222",
+    "received_at": "2026-04-11T14:12:16.726369",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "Childcare fees — review",
+    "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00175",
+    "received_at": "2026-04-11T14:37:11.313442",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Water leak from upstairs unit — no response from town council",
+    "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00171",
+    "received_at": "2026-04-11T14:44:32.088233",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "IRAS portal — tax filing issue",
+    "body": "Wanted to say — the LifeSG bills feature is genuinely useful. I now pay my utilities, conservancy, and HDB loan in one place. Took a while to find but it's a quietly good piece of work. More of this please.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00311",
+    "received_at": "2026-04-12T04:22:43.392611",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "Conservancy charge increase",
+    "body": "Hawker prices are quietly creeping up everywhere. $4.50 for chicken rice is now the norm in town. I get inflation but the gap between hawker and food court is closing fast. Any policy levers being considered?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00064",
+    "received_at": "2026-04-12T08:06:43.248133",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "ICA appointment availability",
+    "body": "Wanted to compliment Mr Tan at the Hougang CC. Helped my elderly father with the LifeSG app patiently for almost an hour. This is the kind of public service that builds trust. Please pass on the thanks.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00008",
+    "received_at": "2026-04-12T08:45:49.105022",
+    "from_name": "Priya Devi",
+    "from_email": "priya.devi@example.com",
+    "subject": "Compliment for staff at Ang Mo Kio CC",
+    "body": "Submitted a query to IRAS via the portal 18 working days ago. SLA is 5 working days. No acknowledgement, no holding response, nothing. The portal shows 'in progress.' Please follow up — case ref redacted in this email.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00068",
+    "received_at": "2026-04-12T13:37:07.194058",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "BTO completion delay update?",
+    "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00257",
+    "received_at": "2026-04-13T14:09:02.639232",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "BTO completion delay update?",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00001",
+    "received_at": "2026-04-13T14:26:06.504759",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Bus 27 skipping stops at peak hour",
+    "body": "Bus 12 has been skipping the Bukit Batok stop during peak hour. I've missed three appointments. The drivers say it's because the bus is full but the next one is 25 minutes away. This is unacceptable for a service we pay for.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00215",
+    "received_at": "2026-04-13T16:11:39.960818",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "Suggestion: more feeder buses for Woodlands",
+    "body": "Quick suggestion — could we get more feeder bus frequency for Yishun during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00269",
+    "received_at": "2026-04-13T18:53:42.385559",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Severe overcrowding on Thomson-East Coast line",
+    "body": "I was stuck on the North-East line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00204",
+    "received_at": "2026-04-13T18:57:08.995548",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "Childcare fees — review",
+    "body": "Hawker prices are quietly creeping up everywhere. $4.50 for chicken rice is now the norm in town. I get inflation but the gap between hawker and food court is closing fast. Any policy levers being considered?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00241",
+    "received_at": "2026-04-13T20:13:38.014383",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "MOE FAS application process",
+    "body": "Tried to apply for MOE FAS. The online form crashes on Step 4 every time, both Chrome and Safari. Have screenshots. Called the hotline, was told 'we'll log a ticket.' Two weeks later, no update.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00219",
+    "received_at": "2026-04-13T22:17:42.075328",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Just wanted to say thanks",
+    "body": "Suggestion — could we trial AI-adjusted traffic lights at Woodlands junction? The fixed cycles cause unnecessary waits at 11pm when there's no traffic. Other cities have done this.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00170",
+    "received_at": "2026-04-13T22:25:36.583414",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "MyInfo data outdated — how to update?",
+    "body": "Tried to file my tax return on IRAS this morning. Got a 'Session timeout' error after 30 min of inputting. Lost everything. Why doesn't the form save progress automatically in 2026?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00105",
+    "received_at": "2026-04-13T23:12:22.732933",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "Suggestion: more feeder buses for Hougang",
+    "body": "URGENT — train evacuation at Pasir Ris station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00093",
+    "received_at": "2026-04-14T00:28:00.943949",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Cleanliness at Bukit Batok hawker centre",
+    "body": "The plastic bag charge has been in effect for a while now. Honestly it's working — I see fewer plastic bags everywhere. Small thing but a good policy. Thank you.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00199",
+    "received_at": "2026-04-14T00:30:22.180132",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "Compliment for staff at Ang Mo Kio CC",
+    "body": "Wanted to compliment Mr Tan at the Clementi CC. Helped my elderly father with the LifeSG app patiently for almost an hour. This is the kind of public service that builds trust. Please pass on the thanks.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00034",
+    "received_at": "2026-04-14T00:39:22.772732",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "MyInfo data outdated — how to update?",
+    "body": "My MyInfo address shows my previous address even though I updated it on ICA two months ago. Tried to use it for a bank application and got rejected because the address didn't match my IC. The data sync between agencies is clearly broken.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00098",
+    "received_at": "2026-04-14T01:19:51.954922",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Feedback on the new bus interchange at Hougang",
+    "body": "I was stuck on the North-East line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00019",
+    "received_at": "2026-04-14T03:01:11.425116",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Primary 1 registration outcome — appeal",
+    "body": "School bus fees up 18% this year. The operator says fuel and driver wages. I get it but 18% in one year is a lot for a family with two kids. Is there any subsidy review for middle-income families coming?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00240",
+    "received_at": "2026-04-14T05:51:18.059936",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "Random observation about MRT",
+    "body": "Suggestion — could we trial AI-adjusted traffic lights at Serangoon junction? The fixed cycles cause unnecessary waits at 11pm when there's no traffic. Other cities have done this.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00177",
+    "received_at": "2026-04-14T18:24:28.973757",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Severe overcrowding on East-West line",
+    "body": "URGENT — train evacuation at Serangoon station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00174",
+    "received_at": "2026-04-14T20:48:05.235910",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Singpass login failure on iOS",
+    "body": "My MyInfo address shows my previous address even though I updated it on ICA two months ago. Tried to use it for a bank application and got rejected because the address didn't match my IC. The data sync between agencies is clearly broken.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00131",
+    "received_at": "2026-04-14T21:15:48.778485",
+    "from_name": "Priya Devi",
+    "from_email": "priya.devi@example.com",
+    "subject": "BTO completion delay update?",
+    "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00016",
+    "received_at": "2026-04-15T01:10:54.431180",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "Difficulty getting CHAS appointment",
+    "body": "I'm a CHAS Blue card holder. Tried to book a GP appointment near Clementi for 5 days running. Every clinic is either fully booked or not accepting new CHAS patients. What's the point of the card if I can't get an appointment?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00254",
+    "received_at": "2026-04-15T01:13:26.635097",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "MyInfo data outdated — how to update?",
+    "body": "LifeSG app crashes immediately on launch after the latest update. Android 14, Samsung S23. Reinstalled, cleared cache, same issue. The bus arrival widget worked great before — now I have to use a third party app.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00286",
+    "received_at": "2026-04-15T05:02:50.928720",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Rodent issue in Ang Mo Kio estate",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00218",
+    "received_at": "2026-04-15T06:24:09.293755",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "Cleanliness at Bedok hawker centre",
+    "body": "Construction dust from the BTO site at Clementi is blowing into our flats every afternoon. Reported to NEA, they said within permissible limits. The 'permissible limits' need updating — we can't open windows.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00154",
+    "received_at": "2026-04-15T09:52:47.025146",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "Rodent issue in Yishun estate",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00232",
+    "received_at": "2026-04-15T10:29:58.924775",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Water leak from upstairs unit — no response from town council",
+    "body": "Any update on the BTO at Sengkang? We were told completion Q2 2026 but it's already May and we have no concrete date. We've been renting in the meantime and the costs are mounting. A clear update — even bad news — would help us plan.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00014",
+    "received_at": "2026-04-15T10:47:36.171713",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "ICA passport renewal — Singpass error",
+    "body": "LifeSG app crashes immediately on launch after the latest update. Android 14, Samsung S23. Reinstalled, cleared cache, same issue. The bus arrival widget worked great before — now I have to use a third party app.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00316",
+    "received_at": "2026-04-15T15:19:27.426994",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Compliment for staff at Hougang CC",
+    "body": "Submitted a query to IRAS via the portal 18 working days ago. SLA is 5 working days. No acknowledgement, no holding response, nothing. The portal shows 'in progress.' Please follow up — case ref redacted in this email.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00216",
+    "received_at": "2026-04-15T16:38:28.115027",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "BTO completion delay update?",
+    "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00036",
+    "received_at": "2026-04-16T05:04:32.998680",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "Plastic bag charge — feedback",
+    "body": "Wanted to commend the TNRM programme at our estate — visibly fewer kittens this year compared to 2024 when there were litters everywhere. The volunteers are doing good work. Please continue funding this.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00141",
+    "received_at": "2026-04-16T11:01:45.325975",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "Taxi refusing short trips at Serangoon MRT",
+    "body": "I was stuck on the North-East line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00004",
+    "received_at": "2026-04-16T11:56:55.449158",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "Primary 1 registration outcome — appeal",
+    "body": "Tried to apply for MOE FAS. The online form crashes on Step 4 every time, both Chrome and Safari. Have screenshots. Called the hotline, was told 'we'll log a ticket.' Two weeks later, no update.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00069",
+    "received_at": "2026-04-16T12:21:43.428213",
+    "from_name": "Fatimah Bte Hassan",
+    "from_email": "fatimah.bte.hassan@example.com",
+    "subject": "Food prices at hawker centres — feedback",
+    "body": "Electricity bill jumped 22% this quarter. SP Group says 'global energy market.' Singapore is supposed to have one of the most efficient grids in the world. The pricing volatility being passed straight through to consumers feels lazy.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00244",
+    "received_at": "2026-04-16T12:57:47.261934",
+    "from_name": "Fatimah Bte Hassan",
+    "from_email": "fatimah.bte.hassan@example.com",
+    "subject": "School bus pricing increase",
+    "body": "Full SBB is now in its second year and from a parent's view things have settled. Wanted to share that the streaming-by-subject is working well for my Sec 1 daughter — she's taking H1 Math, G3 English. The flexibility is appreciated.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00085",
+    "received_at": "2026-04-16T14:42:26.867950",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Streetlight outage on Tampines Ave 5",
+    "body": "PMD and bicycle riders consistently using the pedestrian path at high speed along the park connector at Clementi. The 'cyclists dismount' signs are ignored. An elderly resident was knocked down last month. When does enforcement actually happen?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00023",
+    "received_at": "2026-04-16T16:50:04.705924",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Mental health support access",
+    "body": "Just wanted to thank the staff at Serangoon Polyclinic — saw Dr Lim today and she was thorough, kind, and explained everything clearly. Don't always send complaints. Good things happen too.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00259",
+    "received_at": "2026-04-17T04:30:42.256703",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "IRAS portal — tax filing issue",
+    "body": "LifeSG app crashes immediately on launch after the latest update. Android 14, Samsung S23. Reinstalled, cleared cache, same issue. The bus arrival widget worked great before — now I have to use a third party app.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00255",
+    "received_at": "2026-04-17T07:57:32.979455",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "The lift at Block 521 Sengkang has been down for 4 days. I am 78 years old and live on the 14th floor. Yesterday I could not go down to get groceries. My neighbour helped but this cannot continue. When will it be fixed?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00178",
+    "received_at": "2026-04-17T09:49:29.196159",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Electricity tariff",
+    "body": "Conservancy charge went up again. Third increase in two years. We're a working-class family in a 3-room flat. The CDC vouchers help but they don't offset the ongoing fee hikes. Where is the money going?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00009",
+    "received_at": "2026-04-17T12:08:19.657791",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "Suggestion: more feeder buses for Woodlands",
+    "body": "Took a taxi from Tampines MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00003",
+    "received_at": "2026-04-17T14:06:02.432227",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "Feedback on the new HDB upgrading works",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00303",
+    "received_at": "2026-04-17T19:54:36.974627",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "ICA appointment availability",
+    "body": "Wanted to compliment Mr Tan at the Clementi CC. Helped my elderly father with the LifeSG app patiently for almost an hour. This is the kind of public service that builds trust. Please pass on the thanks.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00073",
+    "received_at": "2026-04-17T20:35:00.275532",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Suspicious activity at Serangoon park",
+    "body": "Group of teenagers gathering at the void deck of Block 407 every night until 2-3am. Smoking, drinking, loud music. We've called the police three times. Officers come, they disperse, they're back the next night. We need a more sustained response.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00095",
+    "received_at": "2026-04-17T20:37:04.758098",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "WSG SkillsFuture course quality",
+    "body": "Completed the PCP for tech sales transition. Honest feedback — the structured learning was solid but the employer placement was weak. I ended up at a company that didn't really know what to do with me. Coaching component needs strengthening.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00167",
+    "received_at": "2026-04-17T22:20:52.734189",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Childcare fees — review",
+    "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00301",
+    "received_at": "2026-04-18T02:21:23.717632",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "Cleanliness at Tampines hawker centre",
+    "body": "There's an overgrown branch from the rain tree outside Block 222 that's now touching my 8th floor window. Worried about falling branches in a storm. Reported to town council 3 weeks ago.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00080",
+    "received_at": "2026-04-18T02:23:44.118804",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Taxi refusing short trips at Clementi MRT",
+    "body": "The new bus interchange at Bukit Panjang is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00193",
+    "received_at": "2026-04-18T04:29:52.476477",
+    "from_name": "Ng Pei Shan",
+    "from_email": "ng.pei.shan@example.com",
+    "subject": "LifeSG app crashing on startup",
+    "body": "My MyInfo address shows my previous address even though I updated it on ICA two months ago. Tried to use it for a bank application and got rejected because the address didn't match my IC. The data sync between agencies is clearly broken.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00183",
+    "received_at": "2026-04-18T06:21:18.059899",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "ICA passport renewal — Singpass error",
+    "body": "Wanted to say — the LifeSG bills feature is genuinely useful. I now pay my utilities, conservancy, and HDB loan in one place. Took a while to find but it's a quietly good piece of work. More of this please.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00077",
+    "received_at": "2026-04-18T07:30:53.260434",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "Pedestrian crossing at Punggol — near miss",
+    "body": "Group of teenagers gathering at the void deck of Block 346 every night until 2-3am. Smoking, drinking, loud music. We've called the police three times. Officers come, they disperse, they're back the next night. We need a more sustained response.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00271",
+    "received_at": "2026-04-18T08:40:39.793175",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00055",
+    "received_at": "2026-04-18T13:19:37.479301",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00266",
+    "received_at": "2026-04-18T14:21:15.477883",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "WSG SkillsFuture course quality",
+    "body": "Completed a SkillsFuture course on data analytics. Subsidised. The content was 5 years out of date — no mention of GenAI tools at all in 2026. Trainer was reading slides verbatim. We need quality control on this funding.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00249",
+    "received_at": "2026-04-18T16:58:32.326210",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "CPF withdrawal process feedback",
+    "body": "Submitted a query to IRAS via the portal 18 working days ago. SLA is 5 working days. No acknowledgement, no holding response, nothing. The portal shows 'in progress.' Please follow up — case ref redacted in this email.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00025",
+    "received_at": "2026-04-18T22:23:40.053889",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Mental health support access",
+    "body": "Just wanted to thank the staff at Jurong East Polyclinic — saw Dr Lim today and she was thorough, kind, and explained everything clearly. Don't always send complaints. Good things happen too.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00134",
+    "received_at": "2026-04-19T01:51:30.142475",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "Suspicious activity at Hougang park",
+    "body": "Streetlight outside Block 326 on Yishun Ave 2 has been out for 11 days. It's pitch dark on that stretch. Already reported via OneService twice. When?",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00160",
+    "received_at": "2026-04-19T04:15:32.562292",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Difficulty getting CHAS appointment",
+    "body": "I've been trying to access mental health support through the public system. The IMH wait is 8 weeks. CHAT has limited slots for adults. Private is $300/session and I can't afford it. The 'mental wellness initiatives' are all marketing — actual access is broken.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00126",
+    "received_at": "2026-04-19T06:57:49.741390",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "LifeSG app crashing on startup",
+    "body": "Singpass app keeps logging me out after the update last week. iOS 17.5, iPhone 14. Have to re-authenticate with fingerprint every single time I open the app. Used to work fine. Three friends with iPhones reporting the same.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00305",
+    "received_at": "2026-04-19T09:16:43.364326",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Town council responsiveness",
+    "body": "Trying to book an ICA appointment for my child's passport. Earliest slot is 7 weeks away. We have a confirmed trip in 5 weeks. The walk-in option no longer exists. What are families supposed to do?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00030",
+    "received_at": "2026-04-19T13:51:49.607675",
+    "from_name": "Fatimah Bte Hassan",
+    "from_email": "fatimah.bte.hassan@example.com",
+    "subject": "Vaccination appointment availability",
+    "body": "Just wanted to thank the staff at Pasir Ris Polyclinic — saw Dr Lim today and she was thorough, kind, and explained everything clearly. Don't always send complaints. Good things happen too.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00288",
+    "received_at": "2026-04-19T16:53:42.387392",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "School bus pricing increase",
+    "body": "Tried to apply for MOE FAS. The online form crashes on Step 4 every time, both Chrome and Safari. Have screenshots. Called the hotline, was told 'we'll log a ticket.' Two weeks later, no update.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00127",
+    "received_at": "2026-04-20T01:37:56.374656",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "Career conversion programme feedback",
+    "body": "Completed the PCP for tech sales transition. Honest feedback — the structured learning was solid but the employer placement was weak. I ended up at a company that didn't really know what to do with me. Coaching component needs strengthening.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00096",
+    "received_at": "2026-04-20T07:04:13.750191",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "HDB lift breakdown at Block 743, Pasir Ris",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00172",
+    "received_at": "2026-04-20T10:29:48.273438",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "Difficulty getting CHAS appointment",
+    "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00202",
+    "received_at": "2026-04-20T10:51:31.838579",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "Dengue cluster at Hougang — update",
+    "body": "Wanted to commend the TNRM programme at our estate — visibly fewer kittens this year compared to 2024 when there were litters everywhere. The volunteers are doing good work. Please continue funding this.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00142",
+    "received_at": "2026-04-20T12:04:46.466590",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "WSG SkillsFuture course quality",
+    "body": "Filed a workplace harassment complaint with MOM 4 months ago. Got an outcome letter saying 'closed, no further action.' No interview, no investigation summary. How is this 'closed'?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00129",
+    "received_at": "2026-04-20T14:49:26.600840",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Childcare fees — review",
+    "body": "Conservancy charge went up again. Third increase in two years. We're a working-class family in a 3-room flat. The CDC vouchers help but they don't offset the ongoing fee hikes. Where is the money going?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00128",
+    "received_at": "2026-04-20T15:01:06.769128",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Singpass login failure on iOS",
+    "body": "LifeSG app crashes immediately on launch after the latest update. Android 14, Samsung S23. Reinstalled, cleared cache, same issue. The bus arrival widget worked great before — now I have to use a third party app.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00173",
+    "received_at": "2026-04-20T15:24:24.327157",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "MRT delay on North-South line again this morning",
+    "body": "Quick suggestion — could we get more feeder bus frequency for Choa Chu Kang during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00054",
+    "received_at": "2026-04-21T05:07:35.053262",
+    "from_name": "Tan Wei Ming",
+    "from_email": "tan.wei.ming@example.com",
+    "subject": "Taxi refusing short trips at Yishun MRT",
+    "body": "Have been taking the Thomson-East Coast line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00313",
+    "received_at": "2026-04-21T10:57:53.646953",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Feedback on the new bus interchange at Bukit Panjang",
+    "body": "I was stuck on the Circle line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00189",
+    "received_at": "2026-04-21T10:59:44.383374",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "PSLE scoring concern",
+    "body": "Full SBB is now in its second year and from a parent's view things have settled. Wanted to share that the streaming-by-subject is working well for my Sec 1 daughter — she's taking H1 Math, G3 English. The flexibility is appreciated.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00212",
+    "received_at": "2026-04-22T01:09:24.434466",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "School bus pricing increase",
+    "body": "Tried to apply for MOE FAS. The online form crashes on Step 4 every time, both Chrome and Safari. Have screenshots. Called the hotline, was told 'we'll log a ticket.' Two weeks later, no update.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00176",
+    "received_at": "2026-04-22T02:05:04.978552",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Tree pruning request — overgrown branch",
+    "body": "The plastic bag charge has been in effect for a while now. Honestly it's working — I see fewer plastic bags everywhere. Small thing but a good policy. Thank you.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00117",
+    "received_at": "2026-04-22T04:54:36.115186",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "Tree pruning request — overgrown branch",
+    "body": "Dengue cluster declared at Punggol two weeks ago. I see the NEA notices but I haven't seen any actual fogging in our area. What's the schedule? My neighbour just got diagnosed.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00116",
+    "received_at": "2026-04-22T06:06:44.159608",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Suggestion: more feeder buses for Hougang",
+    "body": "URGENT — train evacuation at Bukit Panjang station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00010",
+    "received_at": "2026-04-22T13:11:58.233862",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "WSG SkillsFuture course quality",
+    "body": "My Workfare payment is 6 weeks late. Hotline says 'processing.' I rely on this. Please check on this with urgency.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00246",
+    "received_at": "2026-04-23T02:17:41.587191",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Feedback on the new bus interchange at Serangoon",
+    "body": "I was stuck on the North-South line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00075",
+    "received_at": "2026-04-23T05:19:04.222997",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "BTO completion delay update?",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00210",
+    "received_at": "2026-04-23T05:40:42.615183",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00058",
+    "received_at": "2026-04-23T08:04:54.760200",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "HDB lift breakdown at Block 228, Choa Chu Kang",
+    "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00317",
+    "received_at": "2026-04-23T10:57:14.173925",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "MyInfo data outdated — how to update?",
+    "body": "LifeSG app crashes immediately on launch after the latest update. Android 14, Samsung S23. Reinstalled, cleared cache, same issue. The bus arrival widget worked great before — now I have to use a third party app.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00252",
+    "received_at": "2026-04-23T12:58:17.205643",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "Why is the North-South line breaking down weekly now?",
+    "body": "Quick suggestion — could we get more feeder bus frequency for Jurong East during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00280",
+    "received_at": "2026-04-23T13:15:16.853324",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "Mental health support access",
+    "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00159",
+    "received_at": "2026-04-23T13:29:57.112813",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "MRT delay on Downtown line again this morning",
+    "body": "URGENT — train evacuation at Bukit Batok station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00053",
+    "received_at": "2026-04-23T14:55:24.608440",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "Conservancy charge increase",
+    "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00083",
+    "received_at": "2026-04-23T16:53:25.092201",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Suggestion: smart traffic lights",
+    "body": "Caught myself appreciating something today — the air-con on the MRT was working perfectly during a heat wave outside. Small thing. Thanks.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00065",
+    "received_at": "2026-04-23T23:44:09.062489",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Workfare payment delay",
+    "body": "My Workfare payment is 6 weeks late. Hotline says 'processing.' I rely on this. Please check on this with urgency.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00258",
+    "received_at": "2026-04-24T01:28:17.621296",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Feedback on the new bus interchange at Clementi",
+    "body": "The new bus interchange at Tampines is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00042",
+    "received_at": "2026-04-24T04:24:20.583040",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "MRT delay on North-East line again this morning",
+    "body": "I was stuck on the Circle line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00147",
+    "received_at": "2026-04-24T07:06:06.625780",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "Difficulty getting CHAS appointment",
+    "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00211",
+    "received_at": "2026-04-24T21:07:00.748656",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Conservancy charge increase",
+    "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00307",
+    "received_at": "2026-04-24T22:04:14.062969",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Dengue cluster at Hougang — update",
+    "body": "There's an overgrown branch from the rain tree outside Block 412 that's now touching my 8th floor window. Worried about falling branches in a storm. Reported to town council 3 weeks ago.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00296",
+    "received_at": "2026-04-25T02:54:59.372620",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "GST voucher amount inadequate",
+    "body": "Childcare fees for my 3-year-old just went up 7%. We're already paying $1,400/month after subsidies. The 'affordable preschool' framing is increasingly disconnected from reality. Please review the subsidy formula.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00203",
+    "received_at": "2026-04-25T04:49:32.969796",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "Compliment for staff at Sengkang CC",
+    "body": "Submitted a query to IRAS via the portal 18 working days ago. SLA is 5 working days. No acknowledgement, no holding response, nothing. The portal shows 'in progress.' Please follow up — case ref redacted in this email.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00161",
+    "received_at": "2026-04-25T11:18:14.356207",
+    "from_name": "Goh Kok Wei",
+    "from_email": "goh.kok.wei@example.com",
+    "subject": "Severe overcrowding on Circle line",
+    "body": "URGENT — train evacuation at Pasir Ris station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00319",
+    "received_at": "2026-04-25T17:54:34.375273",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Cycling on pedestrian paths — enforcement?",
+    "body": "PMD and bicycle riders consistently using the pedestrian path at high speed along the park connector at Sengkang. The 'cyclists dismount' signs are ignored. An elderly resident was knocked down last month. When does enforcement actually happen?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00315",
+    "received_at": "2026-04-25T19:26:45.285678",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Hospital A&E experience — feedback",
+    "body": "Just wanted to thank the staff at Clementi Polyclinic — saw Dr Lim today and she was thorough, kind, and explained everything clearly. Don't always send complaints. Good things happen too.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00005",
+    "received_at": "2026-04-26T00:42:22.868542",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Bus 151 skipping stops at peak hour",
+    "body": "I was stuck on the North-East line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00097",
+    "received_at": "2026-04-26T02:17:23.916037",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "WSG SkillsFuture course quality",
+    "body": "Completed the PCP for tech sales transition. Honest feedback — the structured learning was solid but the employer placement was weak. I ended up at a company that didn't really know what to do with me. Coaching component needs strengthening.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00289",
+    "received_at": "2026-04-26T03:34:04.236075",
+    "from_name": "Fatimah Bte Hassan",
+    "from_email": "fatimah.bte.hassan@example.com",
+    "subject": "School bus pricing increase",
+    "body": "School bus fees up 18% this year. The operator says fuel and driver wages. I get it but 18% in one year is a lot for a family with two kids. Is there any subsidy review for middle-income families coming?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00300",
+    "received_at": "2026-04-26T05:26:49.365028",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "Stray cats — sterilisation programme",
+    "body": "Construction dust from the BTO site at Ang Mo Kio is blowing into our flats every afternoon. Reported to NEA, they said within permissible limits. The 'permissible limits' need updating — we can't open windows.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00072",
+    "received_at": "2026-04-26T05:41:16.004892",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "MRT delay on Downtown line again this morning",
+    "body": "Took a taxi from Toa Payoh MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00185",
+    "received_at": "2026-04-26T10:41:18.969692",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Feedback on the new bus interchange at Choa Chu Kang",
+    "body": "URGENT — train evacuation at Toa Payoh station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00018",
+    "received_at": "2026-04-26T16:52:18.317915",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "Childcare fees — review",
+    "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00292",
+    "received_at": "2026-04-27T07:23:09.093707",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "LifeSG app crashing on startup",
+    "body": "I tried to renew my passport via the ICA portal. Singpass authentication redirects in a loop. Tried 4 times. Eventually had to call the hotline — they were helpful but said it's a known issue with no ETA. Embarrassing for a Smart Nation.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00051",
+    "received_at": "2026-04-27T12:20:33.549594",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "ICA passport renewal — Singpass error",
+    "body": "Singpass app keeps logging me out after the update last week. iOS 17.5, iPhone 14. Have to re-authenticate with fingerprint every single time I open the app. Used to work fine. Three friends with iPhones reporting the same.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00132",
+    "received_at": "2026-04-27T13:23:00.391664",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Town council responsiveness",
+    "body": "I've been emailing the town council for 6 weeks about a faulty drainage cover. Three different officers have replied with 'we'll look into this.' Today I called and was told 'no record found.' Where is the accountability?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00227",
+    "received_at": "2026-04-27T18:16:30.786825",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Suggestion: more feeder buses for Yishun",
+    "body": "Bus 133 has been skipping the Toa Payoh stop during peak hour. I've missed three appointments. The drivers say it's because the bus is full but the next one is 25 minutes away. This is unacceptable for a service we pay for.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00220",
+    "received_at": "2026-04-27T18:51:02.771935",
+    "from_name": "Priya Devi",
+    "from_email": "priya.devi@example.com",
+    "subject": "Career conversion programme feedback",
+    "body": "Completed a SkillsFuture course on data analytics. Subsidised. The content was 5 years out of date — no mention of GenAI tools at all in 2026. Trainer was reading slides verbatim. We need quality control on this funding.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00197",
+    "received_at": "2026-04-27T19:59:36.235704",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Feedback on the new bus interchange at Clementi",
+    "body": "Took a taxi from Bukit Batok MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00224",
+    "received_at": "2026-04-28T02:54:02.595416",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Feedback on full SBB rollout",
+    "body": "School bus fees up 18% this year. The operator says fuel and driver wages. I get it but 18% in one year is a lot for a family with two kids. Is there any subsidy review for middle-income families coming?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00299",
+    "received_at": "2026-04-28T04:01:49.853412",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Food prices at hawker centres — feedback",
+    "body": "Childcare fees for my 3-year-old just went up 7%. We're already paying $1,400/month after subsidies. The 'affordable preschool' framing is increasingly disconnected from reality. Please review the subsidy formula.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00294",
+    "received_at": "2026-04-28T05:16:09.951460",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "Vaccination appointment availability",
+    "body": "Just wanted to thank the staff at Pasir Ris Polyclinic — saw Dr Lim today and she was thorough, kind, and explained everything clearly. Don't always send complaints. Good things happen too.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00251",
+    "received_at": "2026-04-28T07:38:49.790317",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Bus 12 skipping stops at peak hour",
+    "body": "URGENT — train evacuation at Sengkang station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00102",
+    "received_at": "2026-04-28T09:30:26.553092",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "Electricity tariff",
+    "body": "Hawker prices are quietly creeping up everywhere. $4.50 for chicken rice is now the norm in town. I get inflation but the gap between hawker and food court is closing fast. Any policy levers being considered?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00140",
+    "received_at": "2026-04-28T15:09:53.176196",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "The lift at Block 387 Woodlands has been down for 4 days. I am 78 years old and live on the 14th floor. Yesterday I could not go down to get groceries. My neighbour helped but this cannot continue. When will it be fixed?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00103",
+    "received_at": "2026-04-28T17:20:36.575667",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "Pedestrian crossing at Choa Chu Kang — near miss",
+    "body": "Pedestrian crossing at the junction of Ang Mo Kio Ave 3 and Woodlands Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00087",
+    "received_at": "2026-04-28T17:53:33.308590",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Suggestion: more feeder buses for Yishun",
+    "body": "URGENT — train evacuation at Toa Payoh station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00066",
+    "received_at": "2026-04-28T23:00:46.211671",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "Mental health support access",
+    "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00145",
+    "received_at": "2026-04-29T00:17:18.790957",
+    "from_name": "Fatimah Bte Hassan",
+    "from_email": "fatimah.bte.hassan@example.com",
+    "subject": "Feedback on the new bus interchange at Choa Chu Kang",
+    "body": "I was stuck on the Downtown line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00044",
+    "received_at": "2026-04-29T03:21:28.899614",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "GST voucher amount inadequate",
+    "body": "Hawker prices are quietly creeping up everywhere. $4.50 for chicken rice is now the norm in town. I get inflation but the gap between hawker and food court is closing fast. Any policy levers being considered?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00091",
+    "received_at": "2026-04-29T10:49:44.795924",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00190",
+    "received_at": "2026-04-29T11:01:09.256724",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Bus 190 skipping stops at peak hour",
+    "body": "Bus 76 has been skipping the Bukit Panjang stop during peak hour. I've missed three appointments. The drivers say it's because the bus is full but the next one is 25 minutes away. This is unacceptable for a service we pay for.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00281",
+    "received_at": "2026-04-29T12:33:07.691788",
+    "from_name": "Anita Singh",
+    "from_email": "anita.singh@example.com",
+    "subject": "Compliment for staff at Toa Payoh CC",
+    "body": "I've been emailing the town council for 6 weeks about a faulty drainage cover. Three different officers have replied with 'we'll look into this.' Today I called and was told 'no record found.' Where is the accountability?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00118",
+    "received_at": "2026-04-29T12:49:21.649914",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "MyInfo data outdated — how to update?",
+    "body": "Tried to file my tax return on IRAS this morning. Got a 'Session timeout' error after 30 min of inputting. Lost everything. Why doesn't the form save progress automatically in 2026?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00017",
+    "received_at": "2026-04-29T17:06:17.906373",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "LifeSG app crashing on startup",
+    "body": "Tried to file my tax return on IRAS this morning. Got a 'Session timeout' error after 30 min of inputting. Lost everything. Why doesn't the form save progress automatically in 2026?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00198",
+    "received_at": "2026-04-29T18:22:28.287523",
+    "from_name": "Priya Devi",
+    "from_email": "priya.devi@example.com",
+    "subject": "Rodent issue in Pasir Ris estate",
+    "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00152",
+    "received_at": "2026-04-29T19:55:17.033237",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "Foreign worker EP renewal experience",
+    "body": "Going through EP renewal for our domestic helper. MOM portal asks for documents we've already uploaded. Process is opaque — no status visibility. This is stressful for both employer and helper.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00071",
+    "received_at": "2026-04-29T21:07:09.792256",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "IRAS response time — query unanswered",
+    "body": "I've been emailing the town council for 6 weeks about a faulty drainage cover. Three different officers have replied with 'we'll look into this.' Today I called and was told 'no record found.' Where is the accountability?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00158",
+    "received_at": "2026-04-30T03:16:38.986608",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "Renovation noise outside permitted hours",
+    "body": "The HEIP works at our block have started. I just want to say the contractors have been polite and the noise has been within permitted hours. Appreciate that. Just one thing — could you put up more notices in Tamil and Malay too?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00187",
+    "received_at": "2026-04-30T04:05:33.642856",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Feedback on full SBB rollout",
+    "body": "School bus fees up 18% this year. The operator says fuel and driver wages. I get it but 18% in one year is a lot for a family with two kids. Is there any subsidy review for middle-income families coming?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00013",
+    "received_at": "2026-04-30T06:39:33.415105",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "HDB lift breakdown at Block 385, Bedok",
+    "body": "The lift at Block 139 Choa Chu Kang has been down for 4 days. I am 78 years old and live on the 14th floor. Yesterday I could not go down to get groceries. My neighbour helped but this cannot continue. When will it be fixed?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00133",
+    "received_at": "2026-04-30T12:06:05.018841",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Cycling on pedestrian paths — enforcement?",
+    "body": "Pedestrian crossing at the junction of Sengkang Central and Bukit Batok Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00107",
+    "received_at": "2026-04-30T12:10:47.703794",
+    "from_name": "Mohammed Iskandar",
+    "from_email": "mohammed.iskandar@example.com",
+    "subject": "LifeSG app crashing on startup",
+    "body": "Wanted to say — the LifeSG bills feature is genuinely useful. I now pay my utilities, conservancy, and HDB loan in one place. Took a while to find but it's a quietly good piece of work. More of this please.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00262",
+    "received_at": "2026-05-01T00:07:56.079730",
+    "from_name": "Lee Mei Ling",
+    "from_email": "lee.mei.ling@example.com",
+    "subject": "Vaccination appointment availability",
+    "body": "URGENT: my elderly mother fell at home and we're at A&E. She's been waiting 4 hours with a possible hip fracture, no pain relief, no scan yet. Please escalate. +65 91416128",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00247",
+    "received_at": "2026-05-01T01:17:54.717180",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Mental health support access",
+    "body": "I'm a CHAS Blue card holder. Tried to book a GP appointment near Toa Payoh for 5 days running. Every clinic is either fully booked or not accepting new CHAS patients. What's the point of the card if I can't get an appointment?",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00079",
+    "received_at": "2026-05-01T01:39:10.765776",
+    "from_name": "Chen Xiu Ying",
+    "from_email": "chen.xiu.ying@example.com",
+    "subject": "ICA appointment availability",
+    "body": "I've been emailing the town council for 6 weeks about a faulty drainage cover. Three different officers have replied with 'we'll look into this.' Today I called and was told 'no record found.' Where is the accountability?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00309",
+    "received_at": "2026-05-01T12:44:56.375932",
+    "from_name": "Tan Wei Ming",
+    "from_email": "tan.wei.ming@example.com",
+    "subject": "PSLE scoring concern",
+    "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00024",
+    "received_at": "2026-05-01T13:05:51.503120",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "IRAS portal — tax filing issue",
+    "body": "Singpass app keeps logging me out after the update last week. iOS 17.5, iPhone 14. Have to re-authenticate with fingerprint every single time I open the app. Used to work fine. Three friends with iPhones reporting the same.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00278",
+    "received_at": "2026-05-01T18:25:21.847135",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "IRAS portal — tax filing issue",
+    "body": "Wanted to say — the LifeSG bills feature is genuinely useful. I now pay my utilities, conservancy, and HDB loan in one place. Took a while to find but it's a quietly good piece of work. More of this please.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00209",
+    "received_at": "2026-05-01T22:40:08.110959",
+    "from_name": "Koh Cheng Hwee",
+    "from_email": "koh.cheng.hwee@example.com",
+    "subject": "Why is the North-South line breaking down weekly now?",
+    "body": "I was stuck on the Thomson-East Coast line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00049",
+    "received_at": "2026-05-02T00:24:48.111302",
+    "from_name": "Kumar Raj",
+    "from_email": "kumar.raj@example.com",
+    "subject": "Vaccination appointment availability",
+    "body": "I've been trying to access mental health support through the public system. The IMH wait is 8 weeks. CHAT has limited slots for adults. Private is $300/session and I can't afford it. The 'mental wellness initiatives' are all marketing — actual access is broken.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00061",
+    "received_at": "2026-05-02T02:28:56.470311",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Bus 151 skipping stops at peak hour",
+    "body": "Bus 76 has been skipping the Hougang stop during peak hour. I've missed three appointments. The drivers say it's because the bus is full but the next one is 25 minutes away. This is unacceptable for a service we pay for.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00264",
+    "received_at": "2026-05-02T03:21:45.961739",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "Childcare fees — review",
+    "body": "Childcare fees for my 3-year-old just went up 7%. We're already paying $1,400/month after subsidies. The 'affordable preschool' framing is increasingly disconnected from reality. Please review the subsidy formula.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00086",
+    "received_at": "2026-05-02T05:01:32.205970",
+    "from_name": "Vincent Soh",
+    "from_email": "vincent.soh@example.com",
+    "subject": "Foreign worker EP renewal experience",
+    "body": "Filed a workplace harassment complaint with MOM 4 months ago. Got an outcome letter saying 'closed, no further action.' No interview, no investigation summary. How is this 'closed'?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00033",
+    "received_at": "2026-05-02T08:17:21.612336",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Why is the East-West line breaking down weekly now?",
+    "body": "I was stuck on the Downtown line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00312",
+    "received_at": "2026-05-02T19:32:32.796287",
+    "from_name": "Priya Devi",
+    "from_email": "priya.devi@example.com",
+    "subject": "PSLE scoring concern",
+    "body": "School bus fees up 18% this year. The operator says fuel and driver wages. I get it but 18% in one year is a lot for a family with two kids. Is there any subsidy review for middle-income families coming?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00238",
+    "received_at": "2026-05-03T03:26:11.835413",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "PSLE scoring concern",
+    "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00112",
+    "received_at": "2026-05-03T06:03:31.473951",
+    "from_name": "Cheryl Toh",
+    "from_email": "cheryl.toh@example.com",
+    "subject": "Suspicious activity at Bukit Panjang park",
+    "body": "Pedestrian crossing at the junction of Hougang Ave 8 and Clementi Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00138",
+    "received_at": "2026-05-03T06:56:46.355526",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "WSG SkillsFuture course quality",
+    "body": "My Workfare payment is 6 weeks late. Hotline says 'processing.' I rely on this. Please check on this with urgency.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00092",
+    "received_at": "2026-05-03T07:54:27.857290",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "GST voucher amount inadequate",
+    "body": "Childcare fees for my 3-year-old just went up 7%. We're already paying $1,400/month after subsidies. The 'affordable preschool' framing is increasingly disconnected from reality. Please review the subsidy formula.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00041",
+    "received_at": "2026-05-03T09:10:44.564650",
+    "from_name": "Wong Jia Hui",
+    "from_email": "wong.jia.hui@example.com",
+    "subject": "ICA passport renewal — Singpass error",
+    "body": "Singpass app keeps logging me out after the update last week. iOS 17.5, iPhone 14. Have to re-authenticate with fingerprint every single time I open the app. Used to work fine. Three friends with iPhones reporting the same.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00253",
+    "received_at": "2026-05-03T10:32:37.998991",
+    "from_name": "Ong Bee Choo",
+    "from_email": "ong.bee.choo@example.com",
+    "subject": "Vaccination appointment availability",
+    "body": "URGENT: my elderly mother fell at home and we're at A&E. She's been waiting 4 hours with a possible hip fracture, no pain relief, no scan yet. Please escalate. +65 93410856",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00119",
+    "received_at": "2026-05-03T11:21:04.045570",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "Hospital A&E experience — feedback",
+    "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00113",
+    "received_at": "2026-05-03T13:58:52.397036",
+    "from_name": "Rajesh Pillai",
+    "from_email": "rajesh.pillai@example.com",
+    "subject": "ICA passport renewal — Singpass error",
+    "body": "I tried to renew my passport via the ICA portal. Singpass authentication redirects in a loop. Tried 4 times. Eventually had to call the hotline — they were helpful but said it's a known issue with no ETA. Embarrassing for a Smart Nation.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00106",
+    "received_at": "2026-05-03T15:04:54.249276",
+    "from_name": "Fatimah Bte Hassan",
+    "from_email": "fatimah.bte.hassan@example.com",
+    "subject": "MyInfo data outdated — how to update?",
+    "body": "I tried to renew my passport via the ICA portal. Singpass authentication redirects in a loop. Tried 4 times. Eventually had to call the hotline — they were helpful but said it's a known issue with no ETA. Embarrassing for a Smart Nation.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00046",
+    "received_at": "2026-05-03T15:13:21.431057",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "Vaccination appointment availability",
+    "body": "Just wanted to thank the staff at Jurong East Polyclinic — saw Dr Lim today and she was thorough, kind, and explained everything clearly. Don't always send complaints. Good things happen too.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00135",
+    "received_at": "2026-05-03T21:31:49.357918",
+    "from_name": "Tan Wei Ming",
+    "from_email": "tan.wei.ming@example.com",
+    "subject": "Water leak from upstairs unit — no response from town council",
+    "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00318",
+    "received_at": "2026-05-03T22:36:39.564627",
+    "from_name": "Anonymous",
+    "from_email": "anonymous@feedback.gov.sg",
+    "subject": "Severe overcrowding on Downtown line",
+    "body": "Have been taking the North-East line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+    "channel": "whatsapp_bot"
+  },
+  {
+    "id": "FB-00153",
+    "received_at": "2026-05-04T03:12:45.462827",
+    "from_name": "Lim Hui Min",
+    "from_email": "lim.hui.min@example.com",
+    "subject": "Taxi refusing short trips at Pasir Ris MRT",
+    "body": "URGENT — train evacuation at Woodlands station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00108",
+    "received_at": "2026-05-04T04:08:43.163461",
+    "from_name": "Teo Boon Hock",
+    "from_email": "teo.boon.hock@example.com",
+    "subject": "Suggestion: more feeder buses for Sengkang",
+    "body": "Bus 12 has been skipping the Bukit Panjang stop during peak hour. I've missed three appointments. The drivers say it's because the bus is full but the next one is 25 minutes away. This is unacceptable for a service we pay for.",
+    "channel": "email"
+  },
+  {
+    "id": "FB-00139",
+    "received_at": "2026-05-04T11:37:40.532897",
+    "from_name": "Ahmad Faizal",
+    "from_email": "ahmad.faizal@example.com",
+    "subject": "Bus 53 skipping stops at peak hour",
+    "body": "Took a taxi from Jurong East MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+    "channel": "web_form"
+  },
+  {
+    "id": "FB-00206",
+    "received_at": "2026-05-04T12:01:03.486745",
+    "from_name": "Siti Nurhaliza",
+    "from_email": "siti.nurhaliza@example.com",
+    "subject": "Electricity tariff",
+    "body": "Conservancy charge went up again. Third increase in two years. We're a working-class family in a 3-room flat. The CDC vouchers help but they don't offset the ongoing fee hikes. Where is the money going?",
+    "channel": "whatsapp_bot"
+  }
+]

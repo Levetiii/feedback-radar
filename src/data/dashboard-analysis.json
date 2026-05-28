@@ -1,0 +1,3234 @@
+{
+  "generatedAt": "2026-05-28T08:05:16",
+  "methodology": {
+    "topicMethod": "TF-IDF n-grams clustered with KMeans; labels and keywords come from cluster-weighted terms.",
+    "riskMethod": "Weighted keyword signals for safety, vulnerable residents, service outage, medical access, severe delay, repeat unresolved reports, and public disruption.",
+    "llmUse": "No LLM calls and no per-email summarisation.",
+    "topicCountGenerated": 10,
+    "topicCountShown": 6
+  },
+  "datasetSummary": {
+    "totalEmails": 320,
+    "dateStart": "2026-03-10",
+    "dateEnd": "2026-05-04",
+    "dateRangeDisplay": "10 Mar 2026 - 4 May 2026",
+    "lastUpdatedDisplay": "4 May 2026, 12:01",
+    "channels": {
+      "email": 190,
+      "whatsapp_bot": 40,
+      "web_form": 90
+    },
+    "currentWeek": {
+      "label": "28 Apr - 4 May",
+      "count": 53
+    },
+    "previousWeek": {
+      "label": "21 Apr - 27 Apr",
+      "count": 42
+    },
+    "currentWeekDeltaPct": 26,
+    "risingTopicCount": 5,
+    "highRiskCount": 16,
+    "previousHighRiskCount": 14
+  },
+  "weeks": [
+    {
+      "id": "week-1",
+      "label": "10 Mar - 16 Mar",
+      "shortLabel": "10 Mar - 16 Mar",
+      "start": "2026-03-10",
+      "end": "2026-03-16"
+    },
+    {
+      "id": "week-2",
+      "label": "17 Mar - 23 Mar",
+      "shortLabel": "17 Mar - 23 Mar",
+      "start": "2026-03-17",
+      "end": "2026-03-23"
+    },
+    {
+      "id": "week-3",
+      "label": "24 Mar - 30 Mar",
+      "shortLabel": "24 Mar - 30 Mar",
+      "start": "2026-03-24",
+      "end": "2026-03-30"
+    },
+    {
+      "id": "week-4",
+      "label": "31 Mar - 6 Apr",
+      "shortLabel": "31 Mar - 6 Apr",
+      "start": "2026-03-31",
+      "end": "2026-04-06"
+    },
+    {
+      "id": "week-5",
+      "label": "7 Apr - 13 Apr",
+      "shortLabel": "7 Apr - 13 Apr",
+      "start": "2026-04-07",
+      "end": "2026-04-13"
+    },
+    {
+      "id": "week-6",
+      "label": "14 Apr - 20 Apr",
+      "shortLabel": "14 Apr - 20 Apr",
+      "start": "2026-04-14",
+      "end": "2026-04-20"
+    },
+    {
+      "id": "week-7",
+      "label": "21 Apr - 27 Apr",
+      "shortLabel": "21 Apr - 27 Apr",
+      "start": "2026-04-21",
+      "end": "2026-04-27"
+    },
+    {
+      "id": "week-8",
+      "label": "28 Apr - 4 May",
+      "shortLabel": "28 Apr - 4 May",
+      "start": "2026-04-28",
+      "end": "2026-05-04"
+    }
+  ],
+  "topics": [
+    {
+      "id": "topic-1",
+      "clusterId": 5,
+      "label": "Portal / Address",
+      "keywords": [
+        "Working",
+        "Portal",
+        "Address",
+        "Days",
+        "Tried",
+        "ICA",
+        "IRAS",
+        "Working Days"
+      ],
+      "keywordCounts": [
+        {
+          "keyword": "Tried",
+          "count": 5
+        },
+        {
+          "keyword": "ICA",
+          "count": 5
+        },
+        {
+          "keyword": "IRAS",
+          "count": 4
+        },
+        {
+          "keyword": "Portal",
+          "count": 4
+        },
+        {
+          "keyword": "Appointment",
+          "count": 2
+        },
+        {
+          "keyword": "Ago",
+          "count": 1
+        }
+      ],
+      "whyNow": "Tried, IRAS, Portal",
+      "totalCount": 96,
+      "countThisWeek": 12,
+      "countPreviousWeek": 10,
+      "delta": 2,
+      "deltaPct": 20,
+      "trend": "up",
+      "weeklyCounts": [
+        10,
+        10,
+        10,
+        14,
+        11,
+        19,
+        10,
+        12
+      ],
+      "uniqueSenders": 21,
+      "uniqueSendersThisWeek": 11,
+      "channels": {
+        "email": 57,
+        "web_form": 24,
+        "whatsapp_bot": 15
+      },
+      "representativeEmails": [
+        {
+          "id": "FB-00106",
+          "subject": "MyInfo data outdated — how to update?",
+          "body": "I tried to renew my passport via the ICA portal. Singpass authentication redirects in a loop. Tried 4 times. Eventually had to call the hotline — they were helpful but said it's a known issue with no ETA. Embarrassing for a Smart Nation.",
+          "receivedAt": "2026-05-03T15:04:54.249276",
+          "receivedDisplay": "3 May, 15:04",
+          "channel": "web_form"
+        },
+        {
+          "id": "FB-00113",
+          "subject": "ICA passport renewal — Singpass error",
+          "body": "I tried to renew my passport via the ICA portal. Singpass authentication redirects in a loop. Tried 4 times. Eventually had to call the hotline — they were helpful but said it's a known issue with no ETA. Embarrassing for a Smart Nation.",
+          "receivedAt": "2026-05-03T13:58:52.397036",
+          "receivedDisplay": "3 May, 13:58",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00086",
+          "subject": "Foreign worker EP renewal experience",
+          "body": "Filed a workplace harassment complaint with MOM 4 months ago. Got an outcome letter saying 'closed, no further action.' No interview, no investigation summary. How is this 'closed'?",
+          "receivedAt": "2026-05-02T05:01:32.205970",
+          "receivedDisplay": "2 May, 05:01",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00278",
+          "subject": "IRAS portal — tax filing issue",
+          "body": "Wanted to say — the LifeSG bills feature is genuinely useful. I now pay my utilities, conservancy, and HDB loan in one place. Took a while to find but it's a quietly good piece of work. More of this please.",
+          "receivedAt": "2026-05-01T18:25:21.847135",
+          "receivedDisplay": "1 May, 18:25",
+          "channel": "whatsapp_bot"
+        },
+        {
+          "id": "FB-00079",
+          "subject": "ICA appointment availability",
+          "body": "I've been emailing the town council for 6 weeks about a faulty drainage cover. Three different officers have replied with 'we'll look into this.' Today I called and was told 'no record found.' Where is the accountability?",
+          "receivedAt": "2026-05-01T01:39:10.765776",
+          "receivedDisplay": "1 May, 01:39",
+          "channel": "web_form"
+        }
+      ],
+      "rank": 1
+    },
+    {
+      "id": "topic-2",
+      "clusterId": 2,
+      "label": "New Bus Interchange / New Bus",
+      "keywords": [
+        "Late",
+        "Line",
+        "Week",
+        "Bus",
+        "Time",
+        "East",
+        "Interchange",
+        "New Bus Interchange"
+      ],
+      "keywordCounts": [
+        {
+          "keyword": "Line",
+          "count": 5
+        },
+        {
+          "keyword": "Late",
+          "count": 4
+        },
+        {
+          "keyword": "East",
+          "count": 3
+        },
+        {
+          "keyword": "Bus",
+          "count": 1
+        },
+        {
+          "keyword": "Interchange",
+          "count": 1
+        },
+        {
+          "keyword": "New Bus Interchange",
+          "count": 1
+        },
+        {
+          "keyword": "New Bus",
+          "count": 1
+        },
+        {
+          "keyword": "Bus Interchange",
+          "count": 1
+        }
+      ],
+      "whyNow": "Line, Late, East",
+      "totalCount": 44,
+      "countThisWeek": 10,
+      "countPreviousWeek": 10,
+      "delta": 0,
+      "deltaPct": 0,
+      "trend": "flat",
+      "weeklyCounts": [
+        0,
+        3,
+        2,
+        5,
+        8,
+        6,
+        10,
+        10
+      ],
+      "uniqueSenders": 18,
+      "uniqueSendersThisWeek": 8,
+      "channels": {
+        "web_form": 14,
+        "email": 26,
+        "whatsapp_bot": 4
+      },
+      "representativeEmails": [
+        {
+          "id": "FB-00318",
+          "subject": "Severe overcrowding on Downtown line",
+          "body": "Have been taking the North-East line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+          "receivedAt": "2026-05-03T22:36:39.564627",
+          "receivedDisplay": "3 May, 22:36",
+          "channel": "whatsapp_bot"
+        },
+        {
+          "id": "FB-00041",
+          "subject": "ICA passport renewal — Singpass error",
+          "body": "Singpass app keeps logging me out after the update last week. iOS 17.5, iPhone 14. Have to re-authenticate with fingerprint every single time I open the app. Used to work fine. Three friends with iPhones reporting the same.",
+          "receivedAt": "2026-05-03T09:10:44.564650",
+          "receivedDisplay": "3 May, 09:10",
+          "channel": "web_form"
+        },
+        {
+          "id": "FB-00138",
+          "subject": "WSG SkillsFuture course quality",
+          "body": "My Workfare payment is 6 weeks late. Hotline says 'processing.' I rely on this. Please check on this with urgency.",
+          "receivedAt": "2026-05-03T06:56:46.355526",
+          "receivedDisplay": "3 May, 06:56",
+          "channel": "web_form"
+        },
+        {
+          "id": "FB-00112",
+          "subject": "Suspicious activity at Bukit Panjang park",
+          "body": "Pedestrian crossing at the junction of Hougang Ave 8 and Clementi Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+          "receivedAt": "2026-05-03T06:03:31.473951",
+          "receivedDisplay": "3 May, 06:03",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00033",
+          "subject": "Why is the East-West line breaking down weekly now?",
+          "body": "I was stuck on the Downtown line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+          "receivedAt": "2026-05-02T08:17:21.612336",
+          "receivedDisplay": "2 May, 08:17",
+          "channel": "email"
+        }
+      ],
+      "rank": 2
+    },
+    {
+      "id": "topic-3",
+      "clusterId": 8,
+      "label": "School Bus / Childcare Fees",
+      "keywords": [
+        "Year",
+        "18 Year",
+        "Fees",
+        "Review",
+        "Subsidy",
+        "School Bus",
+        "PSLE",
+        "Childcare"
+      ],
+      "keywordCounts": [
+        {
+          "keyword": "Fees",
+          "count": 6
+        },
+        {
+          "keyword": "Review",
+          "count": 6
+        },
+        {
+          "keyword": "Subsidy",
+          "count": 6
+        },
+        {
+          "keyword": "Went",
+          "count": 5
+        },
+        {
+          "keyword": "School Bus",
+          "count": 3
+        },
+        {
+          "keyword": "Childcare",
+          "count": 3
+        },
+        {
+          "keyword": "Childcare Fees",
+          "count": 3
+        },
+        {
+          "keyword": "PSLE",
+          "count": 3
+        }
+      ],
+      "whyNow": "Fees, Review, Subsidy",
+      "totalCount": 27,
+      "countThisWeek": 8,
+      "countPreviousWeek": 5,
+      "delta": 3,
+      "deltaPct": 60,
+      "trend": "up",
+      "weeklyCounts": [
+        4,
+        1,
+        2,
+        2,
+        3,
+        2,
+        5,
+        8
+      ],
+      "uniqueSenders": 14,
+      "uniqueSendersThisWeek": 6,
+      "channels": {
+        "email": 17,
+        "web_form": 7,
+        "whatsapp_bot": 3
+      },
+      "representativeEmails": [
+        {
+          "id": "FB-00092",
+          "subject": "GST voucher amount inadequate",
+          "body": "Childcare fees for my 3-year-old just went up 7%. We're already paying $1,400/month after subsidies. The 'affordable preschool' framing is increasingly disconnected from reality. Please review the subsidy formula.",
+          "receivedAt": "2026-05-03T07:54:27.857290",
+          "receivedDisplay": "3 May, 07:54",
+          "channel": "web_form"
+        },
+        {
+          "id": "FB-00238",
+          "subject": "PSLE scoring concern",
+          "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+          "receivedAt": "2026-05-03T03:26:11.835413",
+          "receivedDisplay": "3 May, 03:26",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00312",
+          "subject": "PSLE scoring concern",
+          "body": "School bus fees up 18% this year. The operator says fuel and driver wages. I get it but 18% in one year is a lot for a family with two kids. Is there any subsidy review for middle-income families coming?",
+          "receivedAt": "2026-05-02T19:32:32.796287",
+          "receivedDisplay": "2 May, 19:32",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00264",
+          "subject": "Childcare fees — review",
+          "body": "Childcare fees for my 3-year-old just went up 7%. We're already paying $1,400/month after subsidies. The 'affordable preschool' framing is increasingly disconnected from reality. Please review the subsidy formula.",
+          "receivedAt": "2026-05-02T03:21:45.961739",
+          "receivedDisplay": "2 May, 03:21",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00309",
+          "subject": "PSLE scoring concern",
+          "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+          "receivedAt": "2026-05-01T12:44:56.375932",
+          "receivedDisplay": "1 May, 12:44",
+          "channel": "web_form"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "id": "topic-4",
+      "clusterId": 4,
+      "label": "Elderly Father",
+      "keywords": [
+        "Elderly",
+        "P3",
+        "Polyclinic",
+        "Night",
+        "Took",
+        "Father",
+        "Elderly Father",
+        "Kind"
+      ],
+      "keywordCounts": [
+        {
+          "keyword": "Appointment",
+          "count": 5
+        },
+        {
+          "keyword": "Elderly",
+          "count": 4
+        },
+        {
+          "keyword": "Pain",
+          "count": 4
+        },
+        {
+          "keyword": "Night",
+          "count": 3
+        },
+        {
+          "keyword": "Took",
+          "count": 3
+        },
+        {
+          "keyword": "Polyclinic",
+          "count": 2
+        },
+        {
+          "keyword": "Kind",
+          "count": 2
+        },
+        {
+          "keyword": "P3",
+          "count": 2
+        }
+      ],
+      "whyNow": "Appointment, Elderly, Pain",
+      "totalCount": 39,
+      "countThisWeek": 8,
+      "countPreviousWeek": 6,
+      "delta": 2,
+      "deltaPct": 33,
+      "trend": "up",
+      "weeklyCounts": [
+        4,
+        2,
+        3,
+        5,
+        2,
+        9,
+        6,
+        8
+      ],
+      "uniqueSenders": 14,
+      "uniqueSendersThisWeek": 6,
+      "channels": {
+        "email": 22,
+        "whatsapp_bot": 6,
+        "web_form": 11
+      },
+      "representativeEmails": [
+        {
+          "id": "FB-00139",
+          "subject": "Bus 53 skipping stops at peak hour",
+          "body": "Took a taxi from Jurong East MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+          "receivedAt": "2026-05-04T11:37:40.532897",
+          "receivedDisplay": "4 May, 11:37",
+          "channel": "web_form"
+        },
+        {
+          "id": "FB-00046",
+          "subject": "Vaccination appointment availability",
+          "body": "Just wanted to thank the staff at Jurong East Polyclinic — saw Dr Lim today and she was thorough, kind, and explained everything clearly. Don't always send complaints. Good things happen too.",
+          "receivedAt": "2026-05-03T15:13:21.431057",
+          "receivedDisplay": "3 May, 15:13",
+          "channel": "whatsapp_bot"
+        },
+        {
+          "id": "FB-00119",
+          "subject": "Hospital A&E experience — feedback",
+          "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+          "receivedAt": "2026-05-03T11:21:04.045570",
+          "receivedDisplay": "3 May, 11:21",
+          "channel": "web_form"
+        },
+        {
+          "id": "FB-00253",
+          "subject": "Vaccination appointment availability",
+          "body": "URGENT: my elderly mother fell at home and we're at A&E. She's been waiting 4 hours with a possible hip fracture, no pain relief, no scan yet. Please escalate. +65 93410856",
+          "receivedAt": "2026-05-03T10:32:37.998991",
+          "receivedDisplay": "3 May, 10:32",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00049",
+          "subject": "Vaccination appointment availability",
+          "body": "I've been trying to access mental health support through the public system. The IMH wait is 8 weeks. CHAT has limited slots for adults. Private is $300/session and I can't afford it. The 'mental wellness initiatives' are all marketing — actual access is broken.",
+          "receivedAt": "2026-05-02T00:24:48.111302",
+          "receivedDisplay": "2 May, 00:24",
+          "channel": "web_form"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "id": "topic-5",
+      "clusterId": 0,
+      "label": "Reported Town Council / Reported Town",
+      "keywords": [
+        "Rats",
+        "Estate",
+        "Continue",
+        "Reported Town Council",
+        "Reported Town",
+        "Programme",
+        "Centre",
+        "Floor"
+      ],
+      "keywordCounts": [
+        {
+          "keyword": "Continue",
+          "count": 2
+        },
+        {
+          "keyword": "Floor",
+          "count": 2
+        },
+        {
+          "keyword": "Rats",
+          "count": 1
+        },
+        {
+          "keyword": "Estate",
+          "count": 1
+        },
+        {
+          "keyword": "Centre",
+          "count": 1
+        },
+        {
+          "keyword": "Town Council",
+          "count": 1
+        },
+        {
+          "keyword": "Council",
+          "count": 1
+        }
+      ],
+      "whyNow": "Continue, Floor, Rats",
+      "totalCount": 28,
+      "countThisWeek": 3,
+      "countPreviousWeek": 1,
+      "delta": 2,
+      "deltaPct": 200,
+      "trend": "up",
+      "weeklyCounts": [
+        6,
+        2,
+        3,
+        3,
+        3,
+        7,
+        1,
+        3
+      ],
+      "uniqueSenders": 13,
+      "uniqueSendersThisWeek": 3,
+      "channels": {
+        "web_form": 6,
+        "email": 18,
+        "whatsapp_bot": 4
+      },
+      "representativeEmails": [
+        {
+          "id": "FB-00135",
+          "subject": "Water leak from upstairs unit — no response from town council",
+          "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+          "receivedAt": "2026-05-03T21:31:49.357918",
+          "receivedDisplay": "3 May, 21:31",
+          "channel": "web_form"
+        },
+        {
+          "id": "FB-00013",
+          "subject": "HDB lift breakdown at Block 385, Bedok",
+          "body": "The lift at Block 139 Choa Chu Kang has been down for 4 days. I am 78 years old and live on the 14th floor. Yesterday I could not go down to get groceries. My neighbour helped but this cannot continue. When will it be fixed?",
+          "receivedAt": "2026-04-30T06:39:33.415105",
+          "receivedDisplay": "30 Apr, 06:39",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00140",
+          "subject": "Renovation noise outside permitted hours",
+          "body": "The lift at Block 387 Woodlands has been down for 4 days. I am 78 years old and live on the 14th floor. Yesterday I could not go down to get groceries. My neighbour helped but this cannot continue. When will it be fixed?",
+          "receivedAt": "2026-04-28T15:09:53.176196",
+          "receivedDisplay": "28 Apr, 15:09",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00307",
+          "subject": "Dengue cluster at Hougang — update",
+          "body": "There's an overgrown branch from the rain tree outside Block 412 that's now touching my 8th floor window. Worried about falling branches in a storm. Reported to town council 3 weeks ago.",
+          "receivedAt": "2026-04-24T22:04:14.062969",
+          "receivedDisplay": "24 Apr, 22:04",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00202",
+          "subject": "Dengue cluster at Hougang — update",
+          "body": "Wanted to commend the TNRM programme at our estate — visibly fewer kittens this year compared to 2024 when there were litters everywhere. The volunteers are doing good work. Please continue funding this.",
+          "receivedAt": "2026-04-20T10:51:31.838579",
+          "receivedDisplay": "20 Apr, 10:51",
+          "channel": "email"
+        }
+      ],
+      "rank": 5
+    },
+    {
+      "id": "topic-6",
+      "clusterId": 9,
+      "label": "Renovation Noise / 9am 5pm Weekdays",
+      "keywords": [
+        "Renovation",
+        "Noise",
+        "Started",
+        "Hours",
+        "Unit",
+        "Renovation Noise",
+        "Update",
+        "9am 5pm Weekdays"
+      ],
+      "keywordCounts": [
+        {
+          "keyword": "Renovation",
+          "count": 3
+        },
+        {
+          "keyword": "Noise",
+          "count": 3
+        },
+        {
+          "keyword": "Started",
+          "count": 3
+        },
+        {
+          "keyword": "Hours",
+          "count": 3
+        },
+        {
+          "keyword": "Renovation Noise",
+          "count": 3
+        },
+        {
+          "keyword": "Unit",
+          "count": 2
+        },
+        {
+          "keyword": "NEA Hotline",
+          "count": 2
+        },
+        {
+          "keyword": "45am",
+          "count": 2
+        }
+      ],
+      "whyNow": "Renovation, Noise, Started",
+      "totalCount": 19,
+      "countThisWeek": 3,
+      "countPreviousWeek": 0,
+      "delta": 3,
+      "deltaPct": 100,
+      "trend": "up",
+      "weeklyCounts": [
+        1,
+        1,
+        2,
+        5,
+        5,
+        2,
+        0,
+        3
+      ],
+      "uniqueSenders": 13,
+      "uniqueSendersThisWeek": 3,
+      "channels": {
+        "email": 13,
+        "web_form": 6
+      },
+      "representativeEmails": [
+        {
+          "id": "FB-00158",
+          "subject": "Renovation noise outside permitted hours",
+          "body": "The HEIP works at our block have started. I just want to say the contractors have been polite and the noise has been within permitted hours. Appreciate that. Just one thing — could you put up more notices in Tamil and Malay too?",
+          "receivedAt": "2026-04-30T03:16:38.986608",
+          "receivedDisplay": "30 Apr, 03:16",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00198",
+          "subject": "Rodent issue in Pasir Ris estate",
+          "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+          "receivedAt": "2026-04-29T18:22:28.287523",
+          "receivedDisplay": "29 Apr, 18:22",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00091",
+          "subject": "Renovation noise outside permitted hours",
+          "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+          "receivedAt": "2026-04-29T10:49:44.795924",
+          "receivedDisplay": "29 Apr, 10:49",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00232",
+          "subject": "Water leak from upstairs unit — no response from town council",
+          "body": "Any update on the BTO at Sengkang? We were told completion Q2 2026 but it's already May and we have no concrete date. We've been renting in the meantime and the costs are mounting. A clear update — even bad news — would help us plan.",
+          "receivedAt": "2026-04-15T10:29:58.924775",
+          "receivedDisplay": "15 Apr, 10:29",
+          "channel": "email"
+        },
+        {
+          "id": "FB-00131",
+          "subject": "BTO completion delay update?",
+          "body": "Renovation noise from the unit above us started at 6:45am Saturday. NEA hotline says renovation hours are 9am-5pm weekdays only. This has happened 3 weekends in a row. Need enforcement, not just guidelines.",
+          "receivedAt": "2026-04-14T21:15:48.778485",
+          "receivedDisplay": "14 Apr, 21:15",
+          "channel": "email"
+        }
+      ],
+      "rank": 6
+    }
+  ],
+  "trendRows": [
+    {
+      "week": "10 Mar - 16 Mar",
+      "topic-1": 10,
+      "topic-2": 0,
+      "topic-3": 4,
+      "topic-4": 4,
+      "topic-5": 6,
+      "topic-6": 1
+    },
+    {
+      "week": "17 Mar - 23 Mar",
+      "topic-1": 10,
+      "topic-2": 3,
+      "topic-3": 1,
+      "topic-4": 2,
+      "topic-5": 2,
+      "topic-6": 1
+    },
+    {
+      "week": "24 Mar - 30 Mar",
+      "topic-1": 10,
+      "topic-2": 2,
+      "topic-3": 2,
+      "topic-4": 3,
+      "topic-5": 3,
+      "topic-6": 2
+    },
+    {
+      "week": "31 Mar - 6 Apr",
+      "topic-1": 14,
+      "topic-2": 5,
+      "topic-3": 2,
+      "topic-4": 5,
+      "topic-5": 3,
+      "topic-6": 5
+    },
+    {
+      "week": "7 Apr - 13 Apr",
+      "topic-1": 11,
+      "topic-2": 8,
+      "topic-3": 3,
+      "topic-4": 2,
+      "topic-5": 3,
+      "topic-6": 5
+    },
+    {
+      "week": "14 Apr - 20 Apr",
+      "topic-1": 19,
+      "topic-2": 6,
+      "topic-3": 2,
+      "topic-4": 9,
+      "topic-5": 7,
+      "topic-6": 2
+    },
+    {
+      "week": "21 Apr - 27 Apr",
+      "topic-1": 10,
+      "topic-2": 10,
+      "topic-3": 5,
+      "topic-4": 6,
+      "topic-5": 1,
+      "topic-6": 0
+    },
+    {
+      "week": "28 Apr - 4 May",
+      "topic-1": 12,
+      "topic-2": 10,
+      "topic-3": 8,
+      "topic-4": 8,
+      "topic-5": 3,
+      "topic-6": 3
+    }
+  ],
+  "riskItems": [
+    {
+      "emailId": "FB-00159",
+      "riskLevel": "High",
+      "score": 13,
+      "issue": "URGENT — train evacuation at Bukit Batok station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "severe delay"
+      ],
+      "receivedAt": "2026-04-23T13:29:57.112813",
+      "receivedDisplay": "23 Apr, 13:29",
+      "subject": "MRT delay on Downtown line again this morning",
+      "body": "URGENT — train evacuation at Bukit Batok station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Mohammed Iskandar",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00253",
+      "riskLevel": "High",
+      "score": 11,
+      "issue": "URGENT: my elderly mother fell at home and we're at A&E.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "medical access"
+      ],
+      "receivedAt": "2026-05-03T10:32:37.998991",
+      "receivedDisplay": "3 May, 10:32",
+      "subject": "Vaccination appointment availability",
+      "body": "URGENT: my elderly mother fell at home and we're at A&E. She's been waiting 4 hours with a possible hip fracture, no pain relief, no scan yet. Please escalate. +65 93410856",
+      "fromName": "Ong Bee Choo",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00262",
+      "riskLevel": "High",
+      "score": 11,
+      "issue": "URGENT: my elderly mother fell at home and we're at A&E.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "medical access"
+      ],
+      "receivedAt": "2026-05-01T00:07:56.079730",
+      "receivedDisplay": "1 May, 00:07",
+      "subject": "Vaccination appointment availability",
+      "body": "URGENT: my elderly mother fell at home and we're at A&E. She's been waiting 4 hours with a possible hip fracture, no pain relief, no scan yet. Please escalate. +65 91416128",
+      "fromName": "Lee Mei Ling",
+      "channel": "web_form",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00153",
+      "riskLevel": "High",
+      "score": 10,
+      "issue": "URGENT — train evacuation at Woodlands station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-05-04T03:12:45.462827",
+      "receivedDisplay": "4 May, 03:12",
+      "subject": "Taxi refusing short trips at Pasir Ris MRT",
+      "body": "URGENT — train evacuation at Woodlands station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Lim Hui Min",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00087",
+      "riskLevel": "High",
+      "score": 10,
+      "issue": "URGENT — train evacuation at Toa Payoh station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-28T17:53:33.308590",
+      "receivedDisplay": "28 Apr, 17:53",
+      "subject": "Suggestion: more feeder buses for Yishun",
+      "body": "URGENT — train evacuation at Toa Payoh station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00251",
+      "riskLevel": "High",
+      "score": 10,
+      "issue": "URGENT — train evacuation at Sengkang station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-28T07:38:49.790317",
+      "receivedDisplay": "28 Apr, 07:38",
+      "subject": "Bus 12 skipping stops at peak hour",
+      "body": "URGENT — train evacuation at Sengkang station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Kumar Raj",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00121",
+      "riskLevel": "High",
+      "score": 10,
+      "issue": "URGENT: my elderly mother fell at home and we're at A&E.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "medical access"
+      ],
+      "receivedAt": "2026-04-06T14:33:03.894408",
+      "receivedDisplay": "6 Apr, 14:33",
+      "subject": "Polyclinic wait time at Yishun polyclinic",
+      "body": "URGENT: my elderly mother fell at home and we're at A&E. She's been waiting 4 hours with a possible hip fracture, no pain relief, no scan yet. Please escalate. +65 94789856",
+      "fromName": "Anonymous",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00287",
+      "riskLevel": "High",
+      "score": 10,
+      "issue": "URGENT: my elderly mother fell at home and we're at A&E.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "medical access"
+      ],
+      "receivedAt": "2026-03-15T01:53:08.405670",
+      "receivedDisplay": "15 Mar, 01:53",
+      "subject": "Polyclinic wait time at Bukit Panjang polyclinic",
+      "body": "URGENT: my elderly mother fell at home and we're at A&E. She's been waiting 4 hours with a possible hip fracture, no pain relief, no scan yet. Please escalate. +65 91713023",
+      "fromName": "Ong Bee Choo",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00185",
+      "riskLevel": "High",
+      "score": 9,
+      "issue": "URGENT — train evacuation at Toa Payoh station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-26T10:41:18.969692",
+      "receivedDisplay": "26 Apr, 10:41",
+      "subject": "Feedback on the new bus interchange at Choa Chu Kang",
+      "body": "URGENT — train evacuation at Toa Payoh station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Wong Jia Hui",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00161",
+      "riskLevel": "High",
+      "score": 9,
+      "issue": "URGENT — train evacuation at Pasir Ris station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-25T11:18:14.356207",
+      "receivedDisplay": "25 Apr, 11:18",
+      "subject": "Severe overcrowding on Circle line",
+      "body": "URGENT — train evacuation at Pasir Ris station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Goh Kok Wei",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00042",
+      "riskLevel": "High",
+      "score": 9,
+      "issue": "I was stuck on the Circle line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "unresolved repeat"
+      ],
+      "receivedAt": "2026-04-24T04:24:20.583040",
+      "receivedDisplay": "24 Apr, 04:24",
+      "subject": "MRT delay on North-East line again this morning",
+      "body": "I was stuck on the Circle line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Siti Nurhaliza",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00116",
+      "riskLevel": "High",
+      "score": 9,
+      "issue": "URGENT — train evacuation at Bukit Panjang station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-22T06:06:44.159608",
+      "receivedDisplay": "22 Apr, 06:06",
+      "subject": "Suggestion: more feeder buses for Hougang",
+      "body": "URGENT — train evacuation at Bukit Panjang station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00177",
+      "riskLevel": "High",
+      "score": 9,
+      "issue": "URGENT — train evacuation at Serangoon station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-14T18:24:28.973757",
+      "receivedDisplay": "14 Apr, 18:24",
+      "subject": "Severe overcrowding on East-West line",
+      "body": "URGENT — train evacuation at Serangoon station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Cheryl Toh",
+      "channel": "whatsapp_bot",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00105",
+      "riskLevel": "High",
+      "score": 9,
+      "issue": "URGENT — train evacuation at Pasir Ris station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-13T23:12:22.732933",
+      "receivedDisplay": "13 Apr, 23:12",
+      "subject": "Suggestion: more feeder buses for Hougang",
+      "body": "URGENT — train evacuation at Pasir Ris station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Vincent Soh",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00261",
+      "riskLevel": "High",
+      "score": 9,
+      "issue": "URGENT — train evacuation at Sengkang station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-10T11:01:33.973150",
+      "receivedDisplay": "10 Apr, 11:01",
+      "subject": "Suggestion: more feeder buses for Bukit Batok",
+      "body": "URGENT — train evacuation at Sengkang station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Koh Cheng Hwee",
+      "channel": "whatsapp_bot",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00081",
+      "riskLevel": "High",
+      "score": 9,
+      "issue": "URGENT — train evacuation at Pasir Ris station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-01T22:35:58.102395",
+      "receivedDisplay": "1 Apr, 22:35",
+      "subject": "Why is the Downtown line breaking down weekly now?",
+      "body": "URGENT — train evacuation at Pasir Ris station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Mohammed Iskandar",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00282",
+      "riskLevel": "High",
+      "score": 9,
+      "issue": "URGENT — train evacuation at Choa Chu Kang station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-03-31T10:55:35.287771",
+      "receivedDisplay": "31 Mar, 10:55",
+      "subject": "Feedback on the new bus interchange at Yishun",
+      "body": "URGENT — train evacuation at Choa Chu Kang station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Kumar Raj",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00267",
+      "riskLevel": "High",
+      "score": 9,
+      "issue": "URGENT — train evacuation at Tampines station this morning.",
+      "reasonTags": [
+        "safety",
+        "vulnerable resident",
+        "public disruption"
+      ],
+      "receivedAt": "2026-03-11T01:18:50.420895",
+      "receivedDisplay": "11 Mar, 01:18",
+      "subject": "Bus 53 skipping stops at peak hour",
+      "body": "URGENT — train evacuation at Tampines station this morning. Smoke in the tunnel. We were walked along the tracks. No staff communication for 20 minutes. Elderly passengers were panicking. This was genuinely dangerous and someone needs to explain what happened.",
+      "fromName": "Siti Nurhaliza",
+      "channel": "whatsapp_bot",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00119",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "Took my elderly father to A&E last Tuesday night.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-05-03T11:21:04.045570",
+      "receivedDisplay": "3 May, 11:21",
+      "subject": "Hospital A&E experience — feedback",
+      "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+      "fromName": "Lim Hui Min",
+      "channel": "web_form",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00112",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "Pedestrian crossing at the junction of Hougang Ave 8 and Clementi Ave is dangerous.",
+      "reasonTags": [
+        "safety",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-05-03T06:03:31.473951",
+      "receivedDisplay": "3 May, 06:03",
+      "subject": "Suspicious activity at Bukit Panjang park",
+      "body": "Pedestrian crossing at the junction of Hougang Ave 8 and Clementi Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+      "fromName": "Cheryl Toh",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00033",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "I was stuck on the Downtown line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "public disruption"
+      ],
+      "receivedAt": "2026-05-02T08:17:21.612336",
+      "receivedDisplay": "2 May, 08:17",
+      "subject": "Why is the East-West line breaking down weekly now?",
+      "body": "I was stuck on the Downtown line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00209",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "I was stuck on the Thomson-East Coast line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "public disruption"
+      ],
+      "receivedAt": "2026-05-01T22:40:08.110959",
+      "receivedDisplay": "1 May, 22:40",
+      "subject": "Why is the North-South line breaking down weekly now?",
+      "body": "I was stuck on the Thomson-East Coast line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Koh Cheng Hwee",
+      "channel": "web_form",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00133",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "Pedestrian crossing at the junction of Sengkang Central and Bukit Batok Ave is dangerous.",
+      "reasonTags": [
+        "safety",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-30T12:06:05.018841",
+      "receivedDisplay": "30 Apr, 12:06",
+      "subject": "Cycling on pedestrian paths — enforcement?",
+      "body": "Pedestrian crossing at the junction of Sengkang Central and Bukit Batok Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+      "fromName": "Ong Bee Choo",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00145",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "I was stuck on the Downtown line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-29T00:17:18.790957",
+      "receivedDisplay": "29 Apr, 00:17",
+      "subject": "Feedback on the new bus interchange at Choa Chu Kang",
+      "body": "I was stuck on the Downtown line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Fatimah Bte Hassan",
+      "channel": "web_form",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00066",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "Took my elderly father to A&E last Tuesday night.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-28T23:00:46.211671",
+      "receivedDisplay": "28 Apr, 23:00",
+      "subject": "Mental health support access",
+      "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+      "fromName": "Wong Jia Hui",
+      "channel": "web_form",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00103",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "Pedestrian crossing at the junction of Ang Mo Kio Ave 3 and Woodlands Ave is dangerous.",
+      "reasonTags": [
+        "safety",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-28T17:20:36.575667",
+      "receivedDisplay": "28 Apr, 17:20",
+      "subject": "Pedestrian crossing at Choa Chu Kang — near miss",
+      "body": "Pedestrian crossing at the junction of Ang Mo Kio Ave 3 and Woodlands Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+      "fromName": "Mohammed Iskandar",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00305",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "Trying to book an ICA appointment for my child's passport.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "severe delay"
+      ],
+      "receivedAt": "2026-04-19T09:16:43.364326",
+      "receivedDisplay": "19 Apr, 09:16",
+      "subject": "Town council responsiveness",
+      "body": "Trying to book an ICA appointment for my child's passport. Earliest slot is 7 weeks away. We have a confirmed trip in 5 weeks. The walk-in option no longer exists. What are families supposed to do?",
+      "fromName": "Goh Kok Wei",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00146",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "Trying to book an ICA appointment for my child's passport.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "severe delay"
+      ],
+      "receivedAt": "2026-03-21T12:20:40.651232",
+      "receivedDisplay": "21 Mar, 12:20",
+      "subject": "CPF withdrawal process feedback",
+      "body": "Trying to book an ICA appointment for my child's passport. Earliest slot is 7 weeks away. We have a confirmed trip in 5 weeks. The walk-in option no longer exists. What are families supposed to do?",
+      "fromName": "Tan Wei Ming",
+      "channel": "web_form",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00308",
+      "riskLevel": "High",
+      "score": 8,
+      "issue": "Trying to book an ICA appointment for my child's passport.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "severe delay"
+      ],
+      "receivedAt": "2026-03-14T19:24:34.039565",
+      "receivedDisplay": "14 Mar, 19:24",
+      "subject": "ICA appointment availability",
+      "body": "Trying to book an ICA appointment for my child's passport. Earliest slot is 7 weeks away. We have a confirmed trip in 5 weeks. The walk-in option no longer exists. What are families supposed to do?",
+      "fromName": "Mohammed Iskandar",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00135",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "Water leak from upstairs unit — no response from town council",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "public disruption"
+      ],
+      "receivedAt": "2026-05-03T21:31:49.357918",
+      "receivedDisplay": "3 May, 21:31",
+      "subject": "Water leak from upstairs unit — no response from town council",
+      "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+      "fromName": "Tan Wei Ming",
+      "channel": "web_form",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00049",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "I've been trying to access mental health support through the public system.",
+      "reasonTags": [
+        "medical access",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-05-02T00:24:48.111302",
+      "receivedDisplay": "2 May, 00:24",
+      "subject": "Vaccination appointment availability",
+      "body": "I've been trying to access mental health support through the public system. The IMH wait is 8 weeks. CHAT has limited slots for adults. Private is $300/session and I can't afford it. The 'mental wellness initiatives' are all marketing — actual access is broken.",
+      "fromName": "Kumar Raj",
+      "channel": "web_form",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00079",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "I've been emailing the town council for 6 weeks about a faulty drainage cover.",
+      "reasonTags": [
+        "medical access",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-05-01T01:39:10.765776",
+      "receivedDisplay": "1 May, 01:39",
+      "subject": "ICA appointment availability",
+      "body": "I've been emailing the town council for 6 weeks about a faulty drainage cover. Three different officers have replied with 'we'll look into this.' Today I called and was told 'no record found.' Where is the accountability?",
+      "fromName": "Chen Xiu Ying",
+      "channel": "web_form",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00005",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "I was stuck on the North-East line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-26T00:42:22.868542",
+      "receivedDisplay": "26 Apr, 00:42",
+      "subject": "Bus 151 skipping stops at peak hour",
+      "body": "I was stuck on the North-East line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Ong Bee Choo",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00147",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "Took my elderly father to A&E last Tuesday night.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-24T07:06:06.625780",
+      "receivedDisplay": "24 Apr, 07:06",
+      "subject": "Difficulty getting CHAS appointment",
+      "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+      "fromName": "Rajesh Pillai",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00280",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "Took my elderly father to A&E last Tuesday night.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-23T13:15:16.853324",
+      "receivedDisplay": "23 Apr, 13:15",
+      "subject": "Mental health support access",
+      "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+      "fromName": "Lim Hui Min",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00246",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "I was stuck on the North-South line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-23T02:17:41.587191",
+      "receivedDisplay": "23 Apr, 02:17",
+      "subject": "Feedback on the new bus interchange at Serangoon",
+      "body": "I was stuck on the North-South line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Teo Boon Hock",
+      "channel": "web_form",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00313",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "I was stuck on the Circle line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-21T10:57:53.646953",
+      "receivedDisplay": "21 Apr, 10:57",
+      "subject": "Feedback on the new bus interchange at Bukit Panjang",
+      "body": "I was stuck on the Circle line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Teo Boon Hock",
+      "channel": "web_form",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00172",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "Took my elderly father to A&E last Tuesday night.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-20T10:29:48.273438",
+      "receivedDisplay": "20 Apr, 10:29",
+      "subject": "Difficulty getting CHAS appointment",
+      "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+      "fromName": "Lee Mei Ling",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00141",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "I was stuck on the North-East line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-16T11:01:45.325975",
+      "receivedDisplay": "16 Apr, 11:01",
+      "subject": "Taxi refusing short trips at Serangoon MRT",
+      "body": "I was stuck on the North-East line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Vincent Soh",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00098",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "I was stuck on the North-East line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-14T01:19:51.954922",
+      "receivedDisplay": "14 Apr, 01:19",
+      "subject": "Feedback on the new bus interchange at Hougang",
+      "body": "I was stuck on the North-East line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Chen Xiu Ying",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00269",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "I was stuck on the North-East line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-13T18:53:42.385559",
+      "receivedDisplay": "13 Apr, 18:53",
+      "subject": "Severe overcrowding on Thomson-East Coast line",
+      "body": "I was stuck on the North-East line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Cheryl Toh",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00144",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "Pedestrian crossing at the junction of Hougang Ave 8 and Woodlands Ave is dangerous.",
+      "reasonTags": [
+        "safety",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-09T16:36:27.095917",
+      "receivedDisplay": "9 Apr, 16:36",
+      "subject": "Suspicious activity at Punggol park",
+      "body": "Pedestrian crossing at the junction of Hougang Ave 8 and Woodlands Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+      "fromName": "Cheryl Toh",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00120",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "I was stuck on the North-East line for 35 minutes this morning.",
+      "reasonTags": [
+        "service outage",
+        "severe delay",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-01T06:01:25.559909",
+      "receivedDisplay": "1 Apr, 06:01",
+      "subject": "Severe overcrowding on Circle line",
+      "body": "I was stuck on the North-East line for 35 minutes this morning. This is the third time this week. My kids were late for school and I was late for work. The announcements were useless — just 'train delay due to signal fault' on loop. Please do something.",
+      "fromName": "Anita Singh",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00297",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "Pedestrian crossing at the junction of Jurong East St 13 and Jurong East Ave is dangerous.",
+      "reasonTags": [
+        "safety",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-01T04:34:57.999923",
+      "receivedDisplay": "1 Apr, 04:34",
+      "subject": "Cycling on pedestrian paths — enforcement?",
+      "body": "Pedestrian crossing at the junction of Jurong East St 13 and Jurong East Ave is dangerous. Cars run the red on right-turn arrows. I almost got hit yesterday with my toddler in the stroller. Multiple incidents reported by neighbours over months. Please install a red-light camera.",
+      "fromName": "Siti Nurhaliza",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00168",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "Took my elderly father to A&E last Tuesday night.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-29T05:54:20.331235",
+      "receivedDisplay": "29 Mar, 05:54",
+      "subject": "Mental health support access",
+      "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+      "fromName": "Siti Nurhaliza",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00285",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "Took my elderly father to A&E last Tuesday night.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-28T01:11:15.237647",
+      "receivedDisplay": "28 Mar, 01:11",
+      "subject": "Polyclinic wait time at Bedok polyclinic",
+      "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+      "fromName": "Ng Pei Shan",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00060",
+      "riskLevel": "High",
+      "score": 7,
+      "issue": "Took my elderly father to A&E last Tuesday night.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-19T10:34:55.668055",
+      "receivedDisplay": "19 Mar, 10:34",
+      "subject": "Mental health support access",
+      "body": "Took my elderly father to A&E last Tuesday night. We waited 6 hours before being seen. He was in significant pain. The triage said P3 but his condition turned out to be more serious. Suggesting a review of how P3 is assigned for elderly patients with comorbidities.",
+      "fromName": "Wong Jia Hui",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00018",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Got my GST voucher this month.",
+      "reasonTags": [
+        "vulnerable resident",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-26T16:52:18.317915",
+      "receivedDisplay": "26 Apr, 16:52",
+      "subject": "Childcare fees — review",
+      "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+      "fromName": "Anita Singh",
+      "channel": "email",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00319",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "PMD and bicycle riders consistently using the pedestrian path at high speed along the park connector at Sengkang.",
+      "reasonTags": [
+        "vulnerable resident",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-25T17:54:34.375273",
+      "receivedDisplay": "25 Apr, 17:54",
+      "subject": "Cycling on pedestrian paths — enforcement?",
+      "body": "PMD and bicycle riders consistently using the pedestrian path at high speed along the park connector at Sengkang. The 'cyclists dismount' signs are ignored. An elderly resident was knocked down last month. When does enforcement actually happen?",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00211",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Got my GST voucher this month.",
+      "reasonTags": [
+        "vulnerable resident",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-24T21:07:00.748656",
+      "receivedDisplay": "24 Apr, 21:07",
+      "subject": "Conservancy charge increase",
+      "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00053",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Got my GST voucher this month.",
+      "reasonTags": [
+        "vulnerable resident",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-23T14:55:24.608440",
+      "receivedDisplay": "23 Apr, 14:55",
+      "subject": "Conservancy charge increase",
+      "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+      "fromName": "Lee Mei Ling",
+      "channel": "web_form",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00160",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "I've been trying to access mental health support through the public system.",
+      "reasonTags": [
+        "medical access",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-19T04:15:32.562292",
+      "receivedDisplay": "19 Apr, 04:15",
+      "subject": "Difficulty getting CHAS appointment",
+      "body": "I've been trying to access mental health support through the public system. The IMH wait is 8 weeks. CHAT has limited slots for adults. Private is $300/session and I can't afford it. The 'mental wellness initiatives' are all marketing — actual access is broken.",
+      "fromName": "Wong Jia Hui",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00055",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Renovation noise outside permitted hours",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-18T13:19:37.479301",
+      "receivedDisplay": "18 Apr, 13:19",
+      "subject": "Renovation noise outside permitted hours",
+      "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+      "fromName": "Anita Singh",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00271",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Renovation noise outside permitted hours",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-18T08:40:39.793175",
+      "receivedDisplay": "18 Apr, 08:40",
+      "subject": "Renovation noise outside permitted hours",
+      "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+      "fromName": "Mohammed Iskandar",
+      "channel": "email",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00167",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Got my GST voucher this month.",
+      "reasonTags": [
+        "vulnerable resident",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-17T22:20:52.734189",
+      "receivedDisplay": "17 Apr, 22:20",
+      "subject": "Childcare fees — review",
+      "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+      "fromName": "Goh Kok Wei",
+      "channel": "email",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00303",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Wanted to compliment Mr Tan at the Clementi CC.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access"
+      ],
+      "receivedAt": "2026-04-17T19:54:36.974627",
+      "receivedDisplay": "17 Apr, 19:54",
+      "subject": "ICA appointment availability",
+      "body": "Wanted to compliment Mr Tan at the Clementi CC. Helped my elderly father with the LifeSG app patiently for almost an hour. This is the kind of public service that builds trust. Please pass on the thanks.",
+      "fromName": "Anonymous",
+      "channel": "web_form",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00085",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "PMD and bicycle riders consistently using the pedestrian path at high speed along the park connector at Clementi.",
+      "reasonTags": [
+        "vulnerable resident",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-16T14:42:26.867950",
+      "receivedDisplay": "16 Apr, 14:42",
+      "subject": "Streetlight outage on Tampines Ave 5",
+      "body": "PMD and bicycle riders consistently using the pedestrian path at high speed along the park connector at Clementi. The 'cyclists dismount' signs are ignored. An elderly resident was knocked down last month. When does enforcement actually happen?",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00064",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Wanted to compliment Mr Tan at the Hougang CC.",
+      "reasonTags": [
+        "vulnerable resident",
+        "medical access"
+      ],
+      "receivedAt": "2026-04-12T08:06:43.248133",
+      "receivedDisplay": "12 Apr, 08:06",
+      "subject": "ICA appointment availability",
+      "body": "Wanted to compliment Mr Tan at the Hougang CC. Helped my elderly father with the LifeSG app patiently for almost an hour. This is the kind of public service that builds trust. Please pass on the thanks.",
+      "fromName": "Wong Jia Hui",
+      "channel": "web_form",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00222",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Got my GST voucher this month.",
+      "reasonTags": [
+        "vulnerable resident",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-11T14:12:16.726369",
+      "receivedDisplay": "11 Apr, 14:12",
+      "subject": "Childcare fees — review",
+      "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+      "fromName": "Lee Mei Ling",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00225",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "I've been trying to access mental health support through the public system.",
+      "reasonTags": [
+        "medical access",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-10T19:47:09.989635",
+      "receivedDisplay": "10 Apr, 19:47",
+      "subject": "Vaccination appointment availability",
+      "body": "I've been trying to access mental health support through the public system. The IMH wait is 8 weeks. CHAT has limited slots for adults. Private is $300/session and I can't afford it. The 'mental wellness initiatives' are all marketing — actual access is broken.",
+      "fromName": "Ong Bee Choo",
+      "channel": "web_form",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00228",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "I saw a man taking photos of children at the playground in Ang Mo Kio park this evening.",
+      "reasonTags": [
+        "vulnerable resident",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-09T07:09:09.538908",
+      "receivedDisplay": "9 Apr, 07:09",
+      "subject": "Cycling on pedestrian paths — enforcement?",
+      "body": "I saw a man taking photos of children at the playground in Ang Mo Kio park this evening. Approached him, he claimed he was photographing 'the architecture.' Reported to police, they took a statement. Wanted to flag this to NParks too — staff presence at playgrounds during after-school hours would help.",
+      "fromName": "Kumar Raj",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00151",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Got my GST voucher this month.",
+      "reasonTags": [
+        "vulnerable resident",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-09T04:35:58.153831",
+      "receivedDisplay": "9 Apr, 04:35",
+      "subject": "Childcare fees — review",
+      "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+      "fromName": "Chen Xiu Ying",
+      "channel": "email",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00320",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "I saw a man taking photos of children at the playground in Pasir Ris park this evening.",
+      "reasonTags": [
+        "vulnerable resident",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-06T00:26:21.040592",
+      "receivedDisplay": "6 Apr, 00:26",
+      "subject": "Pedestrian crossing at Sengkang — near miss",
+      "body": "I saw a man taking photos of children at the playground in Pasir Ris park this evening. Approached him, he claimed he was photographing 'the architecture.' Reported to police, they took a statement. Wanted to flag this to NParks too — staff presence at playgrounds during after-school hours would help.",
+      "fromName": "Tan Wei Ming",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00291",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "I saw a man taking photos of children at the playground in Jurong East park this evening.",
+      "reasonTags": [
+        "vulnerable resident",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-04T00:24:06.856156",
+      "receivedDisplay": "4 Apr, 00:24",
+      "subject": "Cycling on pedestrian paths — enforcement?",
+      "body": "I saw a man taking photos of children at the playground in Jurong East park this evening. Approached him, he claimed he was photographing 'the architecture.' Reported to police, they took a statement. Wanted to flag this to NParks too — staff presence at playgrounds during after-school hours would help.",
+      "fromName": "Wong Jia Hui",
+      "channel": "web_form",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00279",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Have been taking the Circle line for 12 years.",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "public disruption"
+      ],
+      "receivedAt": "2026-03-31T21:08:23.660852",
+      "receivedDisplay": "31 Mar, 21:08",
+      "subject": "MRT delay on Downtown line again this morning",
+      "body": "Have been taking the Circle line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+      "fromName": "Vincent Soh",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00214",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Got my GST voucher this month.",
+      "reasonTags": [
+        "vulnerable resident",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-31T16:20:05.931587",
+      "receivedDisplay": "31 Mar, 16:20",
+      "subject": "Food prices at hawker centres — feedback",
+      "body": "Got my GST voucher this month. Appreciate it. But realistically, the amount covers maybe 2 weeks of additional grocery cost given current price levels. Please consider increasing the assistance tier for households with elderly dependents.",
+      "fromName": "Ahmad Faizal",
+      "channel": "email",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00196",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "Renovation noise outside permitted hours",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "public disruption"
+      ],
+      "receivedAt": "2026-03-24T09:09:59.443745",
+      "receivedDisplay": "24 Mar, 09:09",
+      "subject": "Renovation noise outside permitted hours",
+      "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+      "fromName": "Priya Devi",
+      "channel": "email",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00015",
+      "riskLevel": "High",
+      "score": 6,
+      "issue": "PMD and bicycle riders consistently using the pedestrian path at high speed along the park connector at Jurong East.",
+      "reasonTags": [
+        "vulnerable resident",
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-11T12:49:05.415962",
+      "receivedDisplay": "11 Mar, 12:49",
+      "subject": "Cycling on pedestrian paths — enforcement?",
+      "body": "PMD and bicycle riders consistently using the pedestrian path at high speed along the park connector at Jurong East. The 'cyclists dismount' signs are ignored. An elderly resident was knocked down last month. When does enforcement actually happen?",
+      "fromName": "Ng Pei Shan",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00113",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "I tried to renew my passport via the ICA portal.",
+      "reasonTags": [
+        "service outage",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-05-03T13:58:52.397036",
+      "receivedDisplay": "3 May, 13:58",
+      "subject": "ICA passport renewal — Singpass error",
+      "body": "I tried to renew my passport via the ICA portal. Singpass authentication redirects in a loop. Tried 4 times. Eventually had to call the hotline — they were helpful but said it's a known issue with no ETA. Embarrassing for a Smart Nation.",
+      "fromName": "Rajesh Pillai",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00041",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "Singpass app keeps logging me out after the update last week.",
+      "reasonTags": [
+        "service outage",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-05-03T09:10:44.564650",
+      "receivedDisplay": "3 May, 09:10",
+      "subject": "ICA passport renewal — Singpass error",
+      "body": "Singpass app keeps logging me out after the update last week. iOS 17.5, iPhone 14. Have to re-authenticate with fingerprint every single time I open the app. Used to work fine. Three friends with iPhones reporting the same.",
+      "fromName": "Wong Jia Hui",
+      "channel": "web_form",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00238",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "My child is in P6 this year.",
+      "reasonTags": [
+        "vulnerable resident",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-05-03T03:26:11.835413",
+      "receivedDisplay": "3 May, 03:26",
+      "subject": "PSLE scoring concern",
+      "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00309",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "My child is in P6 this year.",
+      "reasonTags": [
+        "vulnerable resident",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-05-01T12:44:56.375932",
+      "receivedDisplay": "1 May, 12:44",
+      "subject": "PSLE scoring concern",
+      "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+      "fromName": "Tan Wei Ming",
+      "channel": "web_form",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00247",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "I'm a CHAS Blue card holder.",
+      "reasonTags": [
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-05-01T01:17:54.717180",
+      "receivedDisplay": "1 May, 01:17",
+      "subject": "Mental health support access",
+      "body": "I'm a CHAS Blue card holder. Tried to book a GP appointment near Toa Payoh for 5 days running. Every clinic is either fully booked or not accepting new CHAS patients. What's the point of the card if I can't get an appointment?",
+      "fromName": "Koh Cheng Hwee",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00072",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "Took a taxi from Toa Payoh MRT at 11pm last night.",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-26T05:41:16.004892",
+      "receivedDisplay": "26 Apr, 05:41",
+      "subject": "MRT delay on Downtown line again this morning",
+      "body": "Took a taxi from Toa Payoh MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+      "fromName": "Wong Jia Hui",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00258",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "The new bus interchange at Tampines is poorly designed.",
+      "reasonTags": [
+        "vulnerable resident",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-24T01:28:17.621296",
+      "receivedDisplay": "24 Apr, 01:28",
+      "subject": "Feedback on the new bus interchange at Clementi",
+      "body": "The new bus interchange at Tampines is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+      "fromName": "Kumar Raj",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00173",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "Quick suggestion — could we get more feeder bus frequency for Choa Chu Kang during evening peak?",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-20T15:24:24.327157",
+      "receivedDisplay": "20 Apr, 15:24",
+      "subject": "MRT delay on North-South line again this morning",
+      "body": "Quick suggestion — could we get more feeder bus frequency for Choa Chu Kang during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+      "fromName": "Rajesh Pillai",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00080",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "The new bus interchange at Bukit Panjang is poorly designed.",
+      "reasonTags": [
+        "vulnerable resident",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-18T02:23:44.118804",
+      "receivedDisplay": "18 Apr, 02:23",
+      "subject": "Taxi refusing short trips at Clementi MRT",
+      "body": "The new bus interchange at Bukit Panjang is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+      "fromName": "Kumar Raj",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00216",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "BTO completion delay update?",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-15T16:38:28.115027",
+      "receivedDisplay": "15 Apr, 16:38",
+      "subject": "BTO completion delay update?",
+      "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00302",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "Feedback on the new HDB upgrading works",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-11T03:09:45.395448",
+      "receivedDisplay": "11 Apr, 03:09",
+      "subject": "Feedback on the new HDB upgrading works",
+      "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+      "fromName": "Lim Hui Min",
+      "channel": "email",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00052",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "Quick suggestion — could we get more feeder bus frequency for Ang Mo Kio during evening peak?",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-10T20:59:51.763294",
+      "receivedDisplay": "10 Apr, 20:59",
+      "subject": "MRT delay on Circle line again this morning",
+      "body": "Quick suggestion — could we get more feeder bus frequency for Ang Mo Kio during evening peak? Currently 15-min intervals which feels long when buses pass you full.",
+      "fromName": "Ong Bee Choo",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00230",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "The new bus interchange at Choa Chu Kang is poorly designed.",
+      "reasonTags": [
+        "vulnerable resident",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-10T07:19:16.395080",
+      "receivedDisplay": "10 Apr, 07:19",
+      "subject": "Severe overcrowding on North-East line",
+      "body": "The new bus interchange at Choa Chu Kang is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+      "fromName": "Chen Xiu Ying",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00181",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "The new bus interchange at Jurong East is poorly designed.",
+      "reasonTags": [
+        "vulnerable resident",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-09T02:32:19.545982",
+      "receivedDisplay": "9 Apr, 02:32",
+      "subject": "Taxi refusing short trips at Bedok MRT",
+      "body": "The new bus interchange at Jurong East is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+      "fromName": "Ng Pei Shan",
+      "channel": "web_form",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00150",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "The new bus interchange at Woodlands is poorly designed.",
+      "reasonTags": [
+        "vulnerable resident",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-07T11:24:07.719714",
+      "receivedDisplay": "7 Apr, 11:24",
+      "subject": "Bus 12 skipping stops at peak hour",
+      "body": "The new bus interchange at Woodlands is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+      "fromName": "Vincent Soh",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00149",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "Rodent issue in Tampines estate",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-06T12:56:14.211262",
+      "receivedDisplay": "6 Apr, 12:56",
+      "subject": "Rodent issue in Tampines estate",
+      "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+      "fromName": "Ahmad Faizal",
+      "channel": "web_form",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00277",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "My child is in P6 this year.",
+      "reasonTags": [
+        "vulnerable resident",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-01T01:17:29.594680",
+      "receivedDisplay": "1 Apr, 01:17",
+      "subject": "School bus pricing increase",
+      "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+      "fromName": "Ong Bee Choo",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00076",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "Feedback on the new HDB upgrading works",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-27T18:51:28.603666",
+      "receivedDisplay": "27 Mar, 18:51",
+      "subject": "Feedback on the new HDB upgrading works",
+      "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+      "fromName": "Ng Pei Shan",
+      "channel": "email",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00243",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "The new bus interchange at Ang Mo Kio is poorly designed.",
+      "reasonTags": [
+        "vulnerable resident",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-23T14:12:41.822574",
+      "receivedDisplay": "23 Mar, 14:12",
+      "subject": "Severe overcrowding on Circle line",
+      "body": "The new bus interchange at Ang Mo Kio is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+      "fromName": "Teo Boon Hock",
+      "channel": "web_form",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00293",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "The new bus interchange at Jurong East is poorly designed.",
+      "reasonTags": [
+        "vulnerable resident",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-20T07:28:17.322743",
+      "receivedDisplay": "20 Mar, 07:28",
+      "subject": "Feedback on the new bus interchange at Bedok",
+      "body": "The new bus interchange at Jurong East is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00169",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "BTO completion delay update?",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-18T16:46:04.850816",
+      "receivedDisplay": "18 Mar, 16:46",
+      "subject": "BTO completion delay update?",
+      "body": "Rats. Many rats. In the bin centre at our estate. I see them every evening. Reported to the town council last month and someone came once but they're back. We have young kids playing nearby and this is a real health concern.",
+      "fromName": "Tan Wei Ming",
+      "channel": "web_form",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00038",
+      "riskLevel": "Medium",
+      "score": 5,
+      "issue": "The new bus interchange at Clementi is poorly designed.",
+      "reasonTags": [
+        "vulnerable resident",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-17T02:21:10.926002",
+      "receivedDisplay": "17 Mar, 02:21",
+      "subject": "Bus 53 skipping stops at peak hour",
+      "body": "The new bus interchange at Clementi is poorly designed. The bays are far apart, there's no shelter between them, and the wayfinding signs are confusing for elderly residents. My mother nearly missed her bus because she couldn't find the right bay.",
+      "fromName": "Chen Xiu Ying",
+      "channel": "web_form",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00139",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Took a taxi from Jurong East MRT at 11pm last night.",
+      "reasonTags": [
+        "unresolved repeat",
+        "public disruption"
+      ],
+      "receivedAt": "2026-05-04T11:37:40.532897",
+      "receivedDisplay": "4 May, 11:37",
+      "subject": "Bus 53 skipping stops at peak hour",
+      "body": "Took a taxi from Jurong East MRT at 11pm last night. The driver refused short trips outright and tried to charge a flat fare off-meter. Reported to LTA but heard nothing. This is a recurring problem at this stand.",
+      "fromName": "Ahmad Faizal",
+      "channel": "web_form",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00318",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Have been taking the North-East line for 12 years.",
+      "reasonTags": [
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-05-03T22:36:39.564627",
+      "receivedDisplay": "3 May, 22:36",
+      "subject": "Severe overcrowding on Downtown line",
+      "body": "Have been taking the North-East line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+      "fromName": "Anonymous",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00046",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Vaccination appointment availability",
+      "reasonTags": [
+        "medical access"
+      ],
+      "receivedAt": "2026-05-03T15:13:21.431057",
+      "receivedDisplay": "3 May, 15:13",
+      "subject": "Vaccination appointment availability",
+      "body": "Just wanted to thank the staff at Jurong East Polyclinic — saw Dr Lim today and she was thorough, kind, and explained everything clearly. Don't always send complaints. Good things happen too.",
+      "fromName": "Ahmad Faizal",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00071",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "I've been emailing the town council for 6 weeks about a faulty drainage cover.",
+      "reasonTags": [
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-29T21:07:09.792256",
+      "receivedDisplay": "29 Apr, 21:07",
+      "subject": "IRAS response time — query unanswered",
+      "body": "I've been emailing the town council for 6 weeks about a faulty drainage cover. Three different officers have replied with 'we'll look into this.' Today I called and was told 'no record found.' Where is the accountability?",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00017",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Tried to file my tax return on IRAS this morning.",
+      "reasonTags": [
+        "service outage"
+      ],
+      "receivedAt": "2026-04-29T17:06:17.906373",
+      "receivedDisplay": "29 Apr, 17:06",
+      "subject": "LifeSG app crashing on startup",
+      "body": "Tried to file my tax return on IRAS this morning. Got a 'Session timeout' error after 30 min of inputting. Lost everything. Why doesn't the form save progress automatically in 2026?",
+      "fromName": "Teo Boon Hock",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00118",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Tried to file my tax return on IRAS this morning.",
+      "reasonTags": [
+        "service outage"
+      ],
+      "receivedAt": "2026-04-29T12:49:21.649914",
+      "receivedDisplay": "29 Apr, 12:49",
+      "subject": "MyInfo data outdated — how to update?",
+      "body": "Tried to file my tax return on IRAS this morning. Got a 'Session timeout' error after 30 min of inputting. Lost everything. Why doesn't the form save progress automatically in 2026?",
+      "fromName": "Wong Jia Hui",
+      "channel": "web_form",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00281",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "I've been emailing the town council for 6 weeks about a faulty drainage cover.",
+      "reasonTags": [
+        "severe delay",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-29T12:33:07.691788",
+      "receivedDisplay": "29 Apr, 12:33",
+      "subject": "Compliment for staff at Toa Payoh CC",
+      "body": "I've been emailing the town council for 6 weeks about a faulty drainage cover. Three different officers have replied with 'we'll look into this.' Today I called and was told 'no record found.' Where is the accountability?",
+      "fromName": "Anita Singh",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00294",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Vaccination appointment availability",
+      "reasonTags": [
+        "medical access"
+      ],
+      "receivedAt": "2026-04-28T05:16:09.951460",
+      "receivedDisplay": "28 Apr, 05:16",
+      "subject": "Vaccination appointment availability",
+      "body": "Just wanted to thank the staff at Pasir Ris Polyclinic — saw Dr Lim today and she was thorough, kind, and explained everything clearly. Don't always send complaints. Good things happen too.",
+      "fromName": "Lim Hui Min",
+      "channel": "web_form",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00051",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Singpass app keeps logging me out after the update last week.",
+      "reasonTags": [
+        "service outage",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-27T12:20:33.549594",
+      "receivedDisplay": "27 Apr, 12:20",
+      "subject": "ICA passport renewal — Singpass error",
+      "body": "Singpass app keeps logging me out after the update last week. iOS 17.5, iPhone 14. Have to re-authenticate with fingerprint every single time I open the app. Used to work fine. Three friends with iPhones reporting the same.",
+      "fromName": "Ahmad Faizal",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00307",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "There's an overgrown branch from the rain tree outside Block 412 that's now touching my 8th floor window.",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat"
+      ],
+      "receivedAt": "2026-04-24T22:04:14.062969",
+      "receivedDisplay": "24 Apr, 22:04",
+      "subject": "Dengue cluster at Hougang — update",
+      "body": "There's an overgrown branch from the rain tree outside Block 412 that's now touching my 8th floor window. Worried about falling branches in a storm. Reported to town council 3 weeks ago.",
+      "fromName": "Kumar Raj",
+      "channel": "email",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00058",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-23T08:04:54.760200",
+      "receivedDisplay": "23 Apr, 08:04",
+      "subject": "HDB lift breakdown at Block 228, Choa Chu Kang",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Teo Boon Hock",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00210",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-23T05:40:42.615183",
+      "receivedDisplay": "23 Apr, 05:40",
+      "subject": "Renovation noise outside permitted hours",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Teo Boon Hock",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00075",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-23T05:19:04.222997",
+      "receivedDisplay": "23 Apr, 05:19",
+      "subject": "BTO completion delay update?",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Anita Singh",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00054",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Have been taking the Thomson-East Coast line for 12 years.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-21T05:07:35.053262",
+      "receivedDisplay": "21 Apr, 05:07",
+      "subject": "Taxi refusing short trips at Yishun MRT",
+      "body": "Have been taking the Thomson-East Coast line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+      "fromName": "Tan Wei Ming",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00096",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-20T07:04:13.750191",
+      "receivedDisplay": "20 Apr, 07:04",
+      "subject": "HDB lift breakdown at Block 743, Pasir Ris",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Wong Jia Hui",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00301",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "There's an overgrown branch from the rain tree outside Block 222 that's now touching my 8th floor window.",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat"
+      ],
+      "receivedAt": "2026-04-18T02:21:23.717632",
+      "receivedDisplay": "18 Apr, 02:21",
+      "subject": "Cleanliness at Tampines hawker centre",
+      "body": "There's an overgrown branch from the rain tree outside Block 222 that's now touching my 8th floor window. Worried about falling branches in a storm. Reported to town council 3 weeks ago.",
+      "fromName": "Vincent Soh",
+      "channel": "whatsapp_bot",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00003",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-17T14:06:02.432227",
+      "receivedDisplay": "17 Apr, 14:06",
+      "subject": "Feedback on the new HDB upgrading works",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Vincent Soh",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00014",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "LifeSG app crashes immediately on launch after the latest update.",
+      "reasonTags": [
+        "service outage",
+        "public disruption"
+      ],
+      "receivedAt": "2026-04-15T10:47:36.171713",
+      "receivedDisplay": "15 Apr, 10:47",
+      "subject": "ICA passport renewal — Singpass error",
+      "body": "LifeSG app crashes immediately on launch after the latest update. Android 14, Samsung S23. Reinstalled, cleared cache, same issue. The bus arrival widget worked great before — now I have to use a third party app.",
+      "fromName": "Anita Singh",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00232",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Any update on the BTO at Sengkang?",
+      "reasonTags": [
+        "unresolved repeat",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-15T10:29:58.924775",
+      "receivedDisplay": "15 Apr, 10:29",
+      "subject": "Water leak from upstairs unit — no response from town council",
+      "body": "Any update on the BTO at Sengkang? We were told completion Q2 2026 but it's already May and we have no concrete date. We've been renting in the meantime and the costs are mounting. A clear update — even bad news — would help us plan.",
+      "fromName": "Cheryl Toh",
+      "channel": "email",
+      "topicId": "topic-6"
+    },
+    {
+      "emailId": "FB-00154",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-15T09:52:47.025146",
+      "receivedDisplay": "15 Apr, 09:52",
+      "subject": "Rodent issue in Yishun estate",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Rajesh Pillai",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00286",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-15T05:02:50.928720",
+      "receivedDisplay": "15 Apr, 05:02",
+      "subject": "Rodent issue in Ang Mo Kio estate",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Anonymous",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00016",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "I'm a CHAS Blue card holder.",
+      "reasonTags": [
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-15T01:10:54.431180",
+      "receivedDisplay": "15 Apr, 01:10",
+      "subject": "Difficulty getting CHAS appointment",
+      "body": "I'm a CHAS Blue card holder. Tried to book a GP appointment near Clementi for 5 days running. Every clinic is either fully booked or not accepting new CHAS patients. What's the point of the card if I can't get an appointment?",
+      "fromName": "Lee Mei Ling",
+      "channel": "web_form",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00257",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-13T14:09:02.639232",
+      "receivedDisplay": "13 Apr, 14:09",
+      "subject": "BTO completion delay update?",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Ng Pei Shan",
+      "channel": "whatsapp_bot",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00265",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-11T13:16:48.049002",
+      "receivedDisplay": "11 Apr, 13:16",
+      "subject": "Renovation noise outside permitted hours",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Anonymous",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00028",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "The HEIP works at our block have started.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-11T09:50:50.262140",
+      "receivedDisplay": "11 Apr, 09:50",
+      "subject": "BTO completion delay update?",
+      "body": "The HEIP works at our block have started. I just want to say the contractors have been polite and the noise has been within permitted hours. Appreciate that. Just one thing — could you put up more notices in Tamil and Malay too?",
+      "fromName": "Goh Kok Wei",
+      "channel": "web_form",
+      "topicId": "topic-6"
+    },
+    {
+      "emailId": "FB-00130",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "There's an overgrown branch from the rain tree outside Block 563 that's now touching my 8th floor window.",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat"
+      ],
+      "receivedAt": "2026-04-10T10:34:59.737359",
+      "receivedDisplay": "10 Apr, 10:34",
+      "subject": "Cleanliness at Sengkang hawker centre",
+      "body": "There's an overgrown branch from the rain tree outside Block 563 that's now touching my 8th floor window. Worried about falling branches in a storm. Reported to town council 3 weeks ago.",
+      "fromName": "Anonymous",
+      "channel": "web_form",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00274",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-10T07:41:38.059064",
+      "receivedDisplay": "10 Apr, 07:41",
+      "subject": "Feedback on the new HDB upgrading works",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Ng Pei Shan",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00057",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "The senior activity centre at Hougang is great but the programmes are heavily mahjong-focused.",
+      "reasonTags": [
+        "vulnerable resident",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-05T05:39:54.612059",
+      "receivedDisplay": "5 Apr, 05:39",
+      "subject": "RC event feedback",
+      "body": "The senior activity centre at Hougang is great but the programmes are heavily mahjong-focused. Could we get more variety? Brisk walking groups, gardening, simple tech classes for seniors. I asked 12 friends — there's demand.",
+      "fromName": "Mohammed Iskandar",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00195",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "The senior activity centre at Woodlands is great but the programmes are heavily mahjong-focused.",
+      "reasonTags": [
+        "vulnerable resident",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-04T23:19:33.210188",
+      "receivedDisplay": "4 Apr, 23:19",
+      "subject": "Volunteer recognition",
+      "body": "The senior activity centre at Woodlands is great but the programmes are heavily mahjong-focused. Could we get more variety? Brisk walking groups, gardening, simple tech classes for seniors. I asked 12 friends — there's demand.",
+      "fromName": "Kumar Raj",
+      "channel": "web_form",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00012",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-03T08:51:27.178511",
+      "receivedDisplay": "3 Apr, 08:51",
+      "subject": "HDB lift breakdown at Block 782, Hougang",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Goh Kok Wei",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00237",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-02T10:59:23.153194",
+      "receivedDisplay": "2 Apr, 10:59",
+      "subject": "HDB lift breakdown at Block 303, Bukit Panjang",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00148",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Have been taking the East-West line for 12 years.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-02T02:38:06.692789",
+      "receivedDisplay": "2 Apr, 02:38",
+      "subject": "Bus 85 skipping stops at peak hour",
+      "body": "Have been taking the East-West line for 12 years. The reliability has dropped noticeably in the last 3 months. I track the delays — averaging 2 incidents a week now versus maybe 1 a month before. Something has changed and no one is being transparent about it.",
+      "fromName": "Cheryl Toh",
+      "channel": "email",
+      "topicId": "topic-2"
+    },
+    {
+      "emailId": "FB-00242",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Went to Clementi Polyclinic on Monday.",
+      "reasonTags": [
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-04-01T22:52:33.300871",
+      "receivedDisplay": "1 Apr, 22:52",
+      "subject": "Vaccination appointment availability",
+      "body": "Went to Clementi Polyclinic on Monday. 3 hour wait for a 5 minute consultation. The booking system said 30 min wait. The staff were apologetic but this is the third visit in a row. Is there a staffing problem we should know about?",
+      "fromName": "Kumar Raj",
+      "channel": "email",
+      "topicId": "topic-4"
+    },
+    {
+      "emailId": "FB-00208",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "I'm a CHAS Blue card holder.",
+      "reasonTags": [
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-31T16:34:57.510898",
+      "receivedDisplay": "31 Mar, 16:34",
+      "subject": "Hospital A&E experience — feedback",
+      "body": "I'm a CHAS Blue card holder. Tried to book a GP appointment near Yishun for 5 days running. Every clinic is either fully booked or not accepting new CHAS patients. What's the point of the card if I can't get an appointment?",
+      "fromName": "Fatimah Bte Hassan",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00186",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-31T13:40:17.473467",
+      "receivedDisplay": "31 Mar, 13:40",
+      "subject": "HDB lift breakdown at Block 594, Clementi",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Anonymous",
+      "channel": "web_form",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00182",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "I'm a CHAS Blue card holder.",
+      "reasonTags": [
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-30T23:21:16.057782",
+      "receivedDisplay": "30 Mar, 23:21",
+      "subject": "Mental health support access",
+      "body": "I'm a CHAS Blue card holder. Tried to book a GP appointment near Bedok for 5 days running. Every clinic is either fully booked or not accepting new CHAS patients. What's the point of the card if I can't get an appointment?",
+      "fromName": "Chen Xiu Ying",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00213",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "Water has been leaking from my ceiling for two weeks.",
+      "reasonTags": [
+        "severe delay",
+        "public disruption",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-28T11:01:35.260643",
+      "receivedDisplay": "28 Mar, 11:01",
+      "subject": "Renovation noise outside permitted hours",
+      "body": "Water has been leaking from my ceiling for two weeks. I've contacted the town council three times. They told me to settle with the upstairs neighbour directly but he is not responding. The leak is now damaging my ceiling. Please help mediate.",
+      "fromName": "Koh Cheng Hwee",
+      "channel": "email",
+      "topicId": null
+    },
+    {
+      "emailId": "FB-00136",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "We were not allocated a place in our preferred school despite living within 1km.",
+      "reasonTags": [
+        "vulnerable resident",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-27T18:28:30.359869",
+      "receivedDisplay": "27 Mar, 18:28",
+      "subject": "Primary 1 registration outcome — appeal",
+      "body": "We were not allocated a place in our preferred school despite living within 1km. The next school is 2.3km away. With both parents working this is a real logistical issue. Requesting a review of our case. Child's ID redacted but available.",
+      "fromName": "Tan Wei Ming",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00298",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "I'm a CHAS Blue card holder.",
+      "reasonTags": [
+        "medical access",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-26T06:01:30.415687",
+      "receivedDisplay": "26 Mar, 06:01",
+      "subject": "Difficulty getting CHAS appointment",
+      "body": "I'm a CHAS Blue card holder. Tried to book a GP appointment near Toa Payoh for 5 days running. Every clinic is either fully booked or not accepting new CHAS patients. What's the point of the card if I can't get an appointment?",
+      "fromName": "Rajesh Pillai",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00155",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "There's an overgrown branch from the rain tree outside Block 560 that's now touching my 8th floor window.",
+      "reasonTags": [
+        "severe delay",
+        "unresolved repeat"
+      ],
+      "receivedAt": "2026-03-20T11:49:56.765232",
+      "receivedDisplay": "20 Mar, 11:49",
+      "subject": "Plastic bag charge — feedback",
+      "body": "There's an overgrown branch from the rain tree outside Block 560 that's now touching my 8th floor window. Worried about falling branches in a storm. Reported to town council 3 weeks ago.",
+      "fromName": "Tan Wei Ming",
+      "channel": "email",
+      "topicId": "topic-5"
+    },
+    {
+      "emailId": "FB-00094",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "My child is in P6 this year.",
+      "reasonTags": [
+        "vulnerable resident",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-19T00:46:34.973556",
+      "receivedDisplay": "19 Mar, 00:46",
+      "subject": "PSLE scoring concern",
+      "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00110",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "We were not allocated a place in our preferred school despite living within 1km.",
+      "reasonTags": [
+        "vulnerable resident",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-17T01:12:40.724077",
+      "receivedDisplay": "17 Mar, 01:12",
+      "subject": "MOE FAS application process",
+      "body": "We were not allocated a place in our preferred school despite living within 1km. The next school is 2.3km away. With both parents working this is a real logistical issue. Requesting a review of our case. Child's ID redacted but available.",
+      "fromName": "Anonymous",
+      "channel": "email",
+      "topicId": "topic-1"
+    },
+    {
+      "emailId": "FB-00022",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "My child is in P6 this year.",
+      "reasonTags": [
+        "vulnerable resident",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-15T07:10:36.275402",
+      "receivedDisplay": "15 Mar, 07:10",
+      "subject": "Feedback on full SBB rollout",
+      "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+      "fromName": "Ahmad Faizal",
+      "channel": "email",
+      "topicId": "topic-3"
+    },
+    {
+      "emailId": "FB-00236",
+      "riskLevel": "Medium",
+      "score": 4,
+      "issue": "My child is in P6 this year.",
+      "reasonTags": [
+        "vulnerable resident",
+        "detailed complaint"
+      ],
+      "receivedAt": "2026-03-10T00:25:09.368091",
+      "receivedDisplay": "10 Mar, 00:25",
+      "subject": "PSLE scoring concern",
+      "body": "My child is in P6 this year. The PSLE AL system has reduced visible differentiation at the top — three students in his cohort with AL4 went to very different secondary schools. Could MOE clarify the affiliation tiebreaker logic publicly?",
+      "fromName": "Teo Boon Hock",
+      "channel": "email",
+      "topicId": "topic-3"
+    }
+  ],
+  "allRiskItemCount": 134,
+  "qualityChecks": {
+    "processedAllEmails": true,
+    "expectedDateStart": true,
+    "expectedDateEnd": true
+  }
+}
